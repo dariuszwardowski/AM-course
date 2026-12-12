@@ -1,0 +1,581 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Analiza matematyczna",
+    "section": "",
+    "text": "Strona główna",
+    "crumbs": [
+      "Strona główna"
+    ]
+  },
+  {
+    "objectID": "index.html#moduły-tematyczne",
+    "href": "index.html#moduły-tematyczne",
+    "title": "Analiza matematyczna",
+    "section": "Moduły tematyczne",
+    "text": "Moduły tematyczne\n\n\n    \n        MODUŁ 01\n        ℝ\n        Liczby rzeczywiste\n        Aksjomaty, kresy i własności liczb rzeczywistych.\n    \n\n    \n        MODUŁ 02\n        aₙ\n        Ciągi liczbowe\n        Granice, zbieżność i monotoniczność ciągów.\n    \n\n    \n        MODUŁ 03\n        ∑\n        Szeregi liczbowe\n        Zbieżność i kryteria zbieżności szeregów.\n    \n\n    \n        MODUŁ 04\n        lim\n        Granice i ciągłość\n        Granice funkcji i własności funkcji ciągłych.\n    \n\n    \n        MODUŁ 05\n        f′\n        Rachunek różniczkowy\n        Pochodne, ekstrema i badanie funkcji.\n    \n\n    \n        MODUŁ 06\n        ∫\n        Rachunek całkowy\n        Całki oznaczone, nieoznaczone i zastosowania.\n    \n\n\n\n\n\n\n\n\nAdnotacjaInformacje dla studentów\n\n\n\nMateriały dydaktyczne będą systematycznie uzupełniane w trakcie semestru.",
+    "crumbs": [
+      "Strona główna"
+    ]
+  },
+  {
+    "objectID": "intro.html",
+    "href": "intro.html",
+    "title": "Wprowadzenie",
+    "section": "",
+    "text": "Zakres kursu\nKurs analizy matematycznej wprowadza w badanie ciągów, szeregów i funkcji jednej zmiennej rzeczywistej. Zaczynamy od własności liczb rzeczywistych, a następnie poznajemy pojęcie granicy. Granica pozwala opisać zbieżność ciągów i szeregów, badać ciągłość funkcji oraz zdefiniować pochodną i całkę oznaczoną.",
+    "crumbs": [
+      "Wprowadzenie"
+    ]
+  },
+  {
+    "objectID": "intro.html#zakres-kursu",
+    "href": "intro.html#zakres-kursu",
+    "title": "Wprowadzenie",
+    "section": "",
+    "text": "Liczby rzeczywiste. Omawiamy własności liczb rzeczywistych, ograniczoność zbiorów oraz kres dolny i górny.\nCiągi liczbowe. Obliczamy granice i badamy, jak monotoniczność oraz ograniczoność pomagają rozstrzygać o zbieżności ciągu.\nSzeregi liczbowe. Badamy granice sum częściowych i stosujemy kryteria zbieżności szeregów.\nGranice i ciągłość. Wyznaczamy granice funkcji i poznajemy własności funkcji ciągłych.\nRachunek różniczkowy. Obliczamy pochodne i wykorzystujemy je do badania monotoniczności oraz wyznaczania ekstremów funkcji.\nRachunek całkowy. Wyznaczamy funkcje pierwotne, obliczamy całki oznaczone i niewłaściwe oraz wykorzystujemy całki do obliczania pól i objętości.",
+    "crumbs": [
+      "Wprowadzenie"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/index.html",
+    "href": "06-rachunek-calkowy/index.html",
+    "title": "Rachunek całkowy",
+    "section": "",
+    "text": "Plan modułu\nW module 06 wykorzystasz pochodne do znajdowania funkcji pierwotnych. Następnie nauczysz się obliczać całki oznaczone i stosować je do wyznaczania pól oraz objętości. Do pracy przydadzą się wzory na pochodne, granice i rozkład wielomianu na czynniki.\nŹródła i materiały uzupełniające",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Rachunek całkowy"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/index.html#plan-modułu",
+    "href": "06-rachunek-calkowy/index.html#plan-modułu",
+    "title": "Rachunek całkowy",
+    "section": "",
+    "text": "Funkcja pierwotna i całka nieoznaczona\nCałkowanie przez podstawienie\nCałkowanie przez części\nCałkowanie funkcji wymiernych\nCałka oznaczona Riemanna\nPodstawowe twierdzenie rachunku całkowego\nZastosowania całki oznaczonej\nCałki niewłaściwe\nZadania powtórkowe",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Rachunek całkowy"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-nieoznaczona.html",
+    "href": "06-rachunek-calkowy/calka-nieoznaczona.html",
+    "title": "Funkcja pierwotna i całka nieoznaczona",
+    "section": "",
+    "text": "Od pochodnej do funkcji pierwotnej\nStała \\(C\\) jest dowolna na każdym przedziale, na którym całkujemy. Na przykład \\(\\ln|x|\\) ma pochodną \\(1/x\\) dla \\(x\\ne0\\), a na przedziałach \\((-\\infty,0)\\) i \\((0,\\infty)\\) można wybrać stałe niezależnie.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Funkcja pierwotna i całka nieoznaczona"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-nieoznaczona.html#od-pochodnej-do-funkcji-pierwotnej",
+    "href": "06-rachunek-calkowy/calka-nieoznaczona.html#od-pochodnej-do-funkcji-pierwotnej",
+    "title": "Funkcja pierwotna i całka nieoznaczona",
+    "section": "",
+    "text": "Definicja. Funkcja pierwotna\nFunkcja \\(F\\) jest funkcją pierwotną funkcji \\(f\\) na przedziale otwartym \\(I\\), gdy \\(F'(x)=f(x)\\) dla każdego \\(x\\in I\\).\nPrzykład. Funkcja \\(F(x)=x^3\\) jest funkcją pierwotną \\(f(x)=3x^2\\) na \\(\\mathbb R\\), ponieważ \\((x^3)'=3x^2\\).\n\n\nTwierdzenie. Istnienie i postać funkcji pierwotnych\nKażda funkcja ciągła na przedziale otwartym ma na nim funkcję pierwotną. Jeżeli \\(F\\) jest jedną funkcją pierwotną \\(f\\) na tym przedziale, to każda inna ma postać \\(F+C\\) dla pewnego \\(C\\in\\mathbb R\\).\n\n\nDefinicja. Całka nieoznaczona\nCałka nieoznaczona \\(\\int f(x)\\,dx\\) na przedziale \\(I\\) to rodzina wszystkich funkcji pierwotnych \\(f\\) na \\(I\\). Jeśli znamy jedną z nich, zapisujemy tę rodzinę jako \\(F(x)+C\\), gdzie \\(C\\in\\mathbb R\\).\nPrzykład. \\(\\int 3x^2\\,dx=x^3+C\\). Zarówno \\(x^3\\), jak i \\(x^3-4\\) należą do tej rodziny.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Funkcja pierwotna i całka nieoznaczona"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-nieoznaczona.html#podstawowe-wzory",
+    "href": "06-rachunek-calkowy/calka-nieoznaczona.html#podstawowe-wzory",
+    "title": "Funkcja pierwotna i całka nieoznaczona",
+    "section": "Podstawowe wzory",
+    "text": "Podstawowe wzory\n\n\n\n\n\n\n\n\nFunkcja \\(f(x)\\)\nJedna funkcja pierwotna \\(F(x)\\)\nPrzedział lub warunek\n\n\n\n\n\\(x^\\alpha\\)\n\\(\\dfrac{x^{\\alpha+1}}{\\alpha+1}\\)\n\\(x&gt;0\\), \\(\\alpha\\ne-1\\). Dla \\(\\alpha\\) całkowitego nieujemnego wzór obowiązuje na \\(\\mathbb R\\).\n\n\n\\(1/x\\)\n\\(\\ln\\lvert x\\rvert\\)\nDowolny przedział poza zerem\n\n\n\\(e^x\\)\n\\(e^x\\)\n\\(\\mathbb R\\)\n\n\n\\(\\sin x\\)\n\\(-\\cos x\\)\n\\(\\mathbb R\\)\n\n\n\\(\\cos x\\)\n\\(\\sin x\\)\n\\(\\mathbb R\\)\n\n\n\\(1/(1+x^2)\\)\n\\(\\arctan x\\)\n\\(\\mathbb R\\)\n\n\n\n\nTwierdzenie. Liniowość całkowania\nJeśli \\(F'=f\\) i \\(G'=g\\) na tym samym przedziale, to \\(\\int (\\alpha f(x)+\\beta g(x))\\,dx=\\alpha F(x)+\\beta G(x)+C\\) dla dowolnych stałych \\(\\alpha,\\beta\\in\\mathbb R\\).\n\nPrzykład. Całkujemy każdy składnik osobno.\n\\[\n\\int (6x^2-2+\\cos x)\\,dx=2x^3-2x+\\sin x+C.\n\\]\nAby sprawdzić wynik, oblicz pochodną prawej strony. Powinna być równa funkcji podcałkowej.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Funkcja pierwotna i całka nieoznaczona"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-nieoznaczona.html#ćwiczenia-interaktywne",
+    "href": "06-rachunek-calkowy/calka-nieoznaczona.html#ćwiczenia-interaktywne",
+    "title": "Funkcja pierwotna i całka nieoznaczona",
+    "section": "Ćwiczenia interaktywne",
+    "text": "Ćwiczenia interaktywne\nSpróbuj odpowiedzieć w pamięci. W pytaniach 7 i 9 zaznacz wszystkie poprawne odpowiedzi. W pozostałych wybierz po jednej. Każdą odpowiedź możesz sprawdzić przyciskiem Sprawdź.\n\n  \n    1. Która funkcja jest funkcją pierwotną \\(f(x)=4x^3\\) na \\(\\mathbb R\\)?\n     \\(4x^4\\)\n     \\(x^4-2\\)\n     \\(x^3+4\\)\n    Sprawdź\n    \n  \n\n  \n    2. Który zapis opisuje całą rodzinę funkcji \\(\\int \\cos x\\,dx\\) na \\(\\mathbb R\\)?\n     \\(\\sin x\\)\n     \\(-\\sin x+C,\\quad C\\in\\mathbb R\\)\n     \\(\\sin x+C,\\quad C\\in\\mathbb R\\)\n    Sprawdź\n    \n  \n\n  \n    3. Która funkcja jest funkcją pierwotną \\(1/x\\) na \\((-\\infty,0)\\)?\n     \\(\\ln|x|\\)\n     \\(\\ln x\\)\n     \\(-\\ln|x|\\)\n    Sprawdź\n    \n  \n\n  \n    4. Ile wynosi \\(\\int (2x-3)\\,dx\\)?\n     \\(x^2-3+C\\)\n     \\(x^2-3x+C\\)\n     \\(2x^2-3x+C\\)\n    Sprawdź\n    \n  \n\n  \n    5. Dla której funkcji \\(F\\) zachodzi \\(F'(x)=e^x+4x\\) i \\(F(0)=2\\)?\n     \\(e^x+2x^2+2\\)\n     \\(e^x+4x+1\\)\n     \\(e^x+2x^2+1\\)\n    Sprawdź\n    \n  \n\n  \n    6. Jak można dobrać stałe w funkcji pierwotnej \\(1/x\\) na \\(\\mathbb R\\setminus\\{0\\}\\)?\n     Niezależnie po obu stronach zera.\n     Po obu stronach zera musi być ta sama stała.\n     Po obu stronach zera stałe muszą się różnić.\n    Sprawdź\n    \n  \n  \n    7. Zaznacz wszystkie funkcje pierwotne \\(f(x)=2x+\\cos x\\) na \\(\\mathbb R\\).\n     \\(x^2+\\sin x\\)\n     \\(x^2-\\sin x\\)\n     \\(2x+\\sin x\\)\n     \\(x^2+\\sin x-4\\)\n    Sprawdź\n    \n  \n\n  \n    8. Wybierz całkę \\(\\int\\left(\\frac{1}{1+x^2}+2x\\right)\\,dx\\).\n     \\(\\arctan x+2x^2+C\\)\n     \\(\\arctan x+x^2+C\\)\n     \\(\\ln(1+x^2)+x^2+C\\)\n    Sprawdź\n    \n  \n\n  \n    9. Zaznacz wszystkie funkcje pierwotne \\(\\sin x\\) na \\(\\mathbb R\\).\n     \\(-\\cos x\\)\n     \\(\\cos x+2\\)\n     \\(\\sin x-2\\)\n     \\(2-\\cos x\\)\n    Sprawdź",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Funkcja pierwotna i całka nieoznaczona"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-nieoznaczona.html#zadania-do-wykonania",
+    "href": "06-rachunek-calkowy/calka-nieoznaczona.html#zadania-do-wykonania",
+    "title": "Funkcja pierwotna i całka nieoznaczona",
+    "section": "Zadania do wykonania",
+    "text": "Zadania do wykonania\n\nSprawdź, czy \\(F(x)=2x^3-\\sin x\\) jest funkcją pierwotną \\(f(x)=6x^2-\\cos x\\) na \\(\\mathbb R\\).\nOblicz \\(\\int(3x^2+2e^x-5)\\,dx\\) i sprawdź wynik przez różniczkowanie.\nWyznacz funkcję pierwotną \\(f(x)=1/x\\) na \\((0,\\infty)\\) spełniającą \\(F(1)=2\\). Następnie wyznacz funkcję pierwotną tej samej funkcji na \\((-\\infty,0)\\) spełniającą \\(F(-1)=0\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Funkcja pierwotna i całka nieoznaczona"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/podstawienie.html",
+    "href": "06-rachunek-calkowy/podstawienie.html",
+    "title": "Całkowanie przez podstawienie",
+    "section": "",
+    "text": "Przykład z funkcją wykładniczą\nPodstawienie przydaje się, gdy wewnątrz złożenia występuje funkcja, której pochodną widać w pozostałej części wyrażenia.\nW całce \\(\\int x e^{x^2}\\,dx\\) wykładnikiem jest \\(x^2\\), a jego pochodna \\(2x\\) różni się od czynnika \\(x\\) tylko stałą. Dla \\(u=x^2\\) mamy \\(du=2x\\,dx\\), więc\n\\[\n\\int x e^{x^2}\\,dx\n=\\frac12\\int e^u\\,du\n=\\frac12e^{x^2}+C.\n\\]\nPo całkowaniu wróć do zmiennej \\(x\\) i sprawdź wynik przez różniczkowanie.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie przez podstawienie"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/podstawienie.html#przykład-z-mianownikiem",
+    "href": "06-rachunek-calkowy/podstawienie.html#przykład-z-mianownikiem",
+    "title": "Całkowanie przez podstawienie",
+    "section": "Przykład z mianownikiem",
+    "text": "Przykład z mianownikiem\nW całce \\(\\int \\frac{3}{2x-5}\\,dx\\) podstawiamy \\(u=2x-5\\). Ponieważ \\(du=2\\,dx\\), otrzymujemy\n\\[\n\\int \\frac{3}{2x-5}\\,dx\n=\\frac32\\int \\frac{du}{u}\n=\\frac32\\ln|2x-5|+C.\n\\]\nWzór stosujemy na każdym z przedziałów wyznaczonych przez \\(x=5/2\\). Wartość bezwzględna uwzględnia oba znaki wyrażenia \\(2x-5\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie przez podstawienie"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/podstawienie.html#ćwiczenia-interaktywne",
+    "href": "06-rachunek-calkowy/podstawienie.html#ćwiczenia-interaktywne",
+    "title": "Całkowanie przez podstawienie",
+    "section": "Ćwiczenia interaktywne",
+    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Wybierz wynik całkowania \\(\\int\\cos(3x+1)\\,dx\\).\n     \\(\\frac13\\sin(3x+1)+C\\)\n     \\(3\\sin(3x+1)+C\\)\n     \\(-\\frac13\\sin(3x+1)+C\\)\n    Sprawdź\n    \n  \n\n  \n    Zaznacz wszystkie poprawne kroki przy podstawieniu \\(u=x^3\\) w całce \\(\\int 6x^2\\cos(x^3)\\,dx\\).\n     \\(du=x^2\\,dx\\)\n     \\(du=3x^2\\,dx\\)\n     Po podstawieniu otrzymujemy \\(\\int 2\\cos u\\,du\\).\n     Po podstawieniu otrzymujemy \\(\\int 6\\cos u\\,du\\).\n    Sprawdź",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie przez podstawienie"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/podstawienie.html#zadania-do-wykonania",
+    "href": "06-rachunek-calkowy/podstawienie.html#zadania-do-wykonania",
+    "title": "Całkowanie przez podstawienie",
+    "section": "Zadania do wykonania",
+    "text": "Zadania do wykonania\n\nOblicz \\(\\int 2x\\cos(x^2+3)\\,dx\\), przyjmując \\(u=x^2+3\\).\nOblicz \\(\\int(3x-2)^4\\,dx\\). Zapisz podstawienie i sprawdź wynik przez różniczkowanie.\nOblicz \\(\\int \\frac{x}{x^2-4}\\,dx\\). Podaj przedziały, na których można niezależnie wybrać stałą całkowania.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie przez podstawienie"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calkowanie-przez-czesci.html",
+    "href": "06-rachunek-calkowy/calkowanie-przez-czesci.html",
+    "title": "Całkowanie przez części",
+    "section": "",
+    "text": "Przykład z iloczynem\nGdy całkujemy iloczyn, warto sprawdzić, czy jeden czynnik upraszcza się po zróżniczkowaniu, a drugi łatwo scałkować.\nW całce \\(\\int xe^x\\,dx\\) wybieramy \\(u=x\\) i \\(dv=e^x\\,dx\\). Wtedy \\(du=dx\\) oraz \\(v=e^x\\), a nowa całka zawiera już tylko funkcję wykładniczą.\n\\[\n\\int xe^x\\,dx=xe^x-\\int e^x\\,dx=(x-1)e^x+C.\n\\]",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie przez części"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calkowanie-przez-czesci.html#przykład-z-logarytmem",
+    "href": "06-rachunek-calkowy/calkowanie-przez-czesci.html#przykład-z-logarytmem",
+    "title": "Całkowanie przez części",
+    "section": "Przykład z logarytmem",
+    "text": "Przykład z logarytmem\nNa \\((0,\\infty)\\) zapisujemy \\(\\ln x\\) jako iloczyn \\(\\ln x\\cdot 1\\). Wybieramy \\(u=\\ln x\\) i \\(dv=dx\\), więc \\(du=dx/x\\) i \\(v=x\\).\n\\[\n\\int \\ln x\\,dx=x\\ln x-\\int 1\\,dx=x\\ln x-x+C.\n\\]",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie przez części"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calkowanie-przez-czesci.html#ćwiczenia-interaktywne",
+    "href": "06-rachunek-calkowy/calkowanie-przez-czesci.html#ćwiczenia-interaktywne",
+    "title": "Całkowanie przez części",
+    "section": "Ćwiczenia interaktywne",
+    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Dla \\(\\int x e^{2x}\\,dx\\) wybieramy \\(u=x\\), \\(dv=e^{2x}\\,dx\\). Którą funkcję \\(v\\) można przyjąć?\n     \\(e^{2x}\\)\n     \\(2e^{2x}\\)\n     \\(\\frac12e^{2x}\\)\n    Sprawdź\n    \n  \n\n  \n    Całkujemy \\(\\int x\\ln x\\,dx\\) na \\((0,\\infty)\\), przyjmując \\(u=\\ln x\\) i \\(dv=x\\,dx\\). Zaznacz wszystkie poprawne stwierdzenia.\n     \\(du=\\frac{dx}{x}\\)\n     Można przyjąć \\(v=\\frac{x^2}{2}\\).\n     Można przyjąć \\(v=\\ln x\\).\n     \\(v\\,du=\\frac{x^3}{2}\\,dx\\)\n    Sprawdź",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie przez części"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calkowanie-przez-czesci.html#zadania-do-wykonania",
+    "href": "06-rachunek-calkowy/calkowanie-przez-czesci.html#zadania-do-wykonania",
+    "title": "Całkowanie przez części",
+    "section": "Zadania do wykonania",
+    "text": "Zadania do wykonania\n\nOblicz \\(\\int x\\sin x\\,dx\\), wybierając \\(u=x\\) i \\(dv=\\sin x\\,dx\\).\nOblicz \\(\\int x\\ln x\\,dx\\) na \\((0,\\infty)\\). Wybierz czynnik, który po zróżniczkowaniu uprości nową całkę.\nOblicz \\(\\int x^2e^x\\,dx\\), stosując całkowanie przez części dwukrotnie. Sprawdź wynik przez różniczkowanie.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie przez części"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/funkcje-wymierne.html",
+    "href": "06-rachunek-calkowy/funkcje-wymierne.html",
+    "title": "Całkowanie funkcji wymiernych",
+    "section": "",
+    "text": "Rozkład na ułamki proste\nJeżeli stopień licznika jest co najmniej równy stopniowi mianownika, zacznij od dzielenia wielomianów. Pozostały ułamek ma licznik niższego stopnia od mianownika.\nPrzykład. Rozkładamy \\(x^2-1=(x-1)(x+1)\\) i szukamy współczynników \\(A,B\\) spełniających\n\\[\n\\frac{1}{x^2-1}=\\frac{A}{x-1}+\\frac{B}{x+1}.\n\\]\nPo pomnożeniu przez mianownik otrzymujemy tożsamość wielomianową \\(1=A(x+1)+B(x-1)\\). Dla \\(x=1\\) wynika z niej \\(A=1/2\\), a dla \\(x=-1\\) otrzymujemy \\(B=-1/2\\). Zatem\n\\[\n\\int\\frac{dx}{x^2-1}=\\frac12\\ln|x-1|-\\frac12\\ln|x+1|+C.\n\\]\nStałą wybieramy osobno na każdym z trzech przedziałów dziedziny.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie funkcji wymiernych"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/funkcje-wymierne.html#rozkład-na-ułamki-proste",
+    "href": "06-rachunek-calkowy/funkcje-wymierne.html#rozkład-na-ułamki-proste",
+    "title": "Całkowanie funkcji wymiernych",
+    "section": "",
+    "text": "Twierdzenie. Rozkład na ułamki proste\nUłamek wymierny o liczniku stopnia niższego niż mianownik można rozłożyć na sumę ułamków prostych. Dla czynnika \\((x-a)^m\\) w mianowniku występują składniki \\(A_k/(x-a)^k\\), gdzie \\(k=1,\\ldots,m\\). Dla nierozkładalnego nad \\(\\mathbb R\\) czynnika kwadratowego \\(q(x)^m\\) występują składniki \\((B_kx+D_k)/q(x)^k\\) dla tych samych potęg.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie funkcji wymiernych"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/funkcje-wymierne.html#przykład-z-mianownikiem-kwadratowym",
+    "href": "06-rachunek-calkowy/funkcje-wymierne.html#przykład-z-mianownikiem-kwadratowym",
+    "title": "Całkowanie funkcji wymiernych",
+    "section": "Przykład z mianownikiem kwadratowym",
+    "text": "Przykład z mianownikiem kwadratowym\nJeśli licznik jest wielokrotnością pochodnej mianownika, użyj podstawienia. Przy stałym liczniku i mianowniku postaci \\(1+x^2\\) skorzystaj z pochodnej funkcji \\(\\arctan\\). Na przykład\n\\[\n\\int\\frac{x+2}{1+x^2}\\,dx=\\frac12\\ln(1+x^2)+2\\arctan x+C.\n\\]",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie funkcji wymiernych"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/funkcje-wymierne.html#ćwiczenia-interaktywne",
+    "href": "06-rachunek-calkowy/funkcje-wymierne.html#ćwiczenia-interaktywne",
+    "title": "Całkowanie funkcji wymiernych",
+    "section": "Ćwiczenia interaktywne",
+    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Wybierz poprawny rozkład \\(\\frac{x+1}{x(x+2)}\\) na ułamki proste.\n     \\(\\frac{1}{2x}-\\frac{1}{2(x+2)}\\)\n     \\(\\frac{1}{2x}+\\frac{1}{2(x+2)}\\)\n     \\(\\frac{1}{x}+\\frac{1}{x+2}\\)\n    Sprawdź\n    \n  \n\n  \n    Które składniki przewiduje ogólna postać rozkładu ułamka właściwego z mianownikiem \\((x-1)^2(x^2+1)\\)? Zaznacz wszystkie pasujące.\n     \\(\\frac{A}{x-1}\\)\n     \\(\\frac{Bx+C}{(x^2+1)^2}\\)\n     \\(\\frac{D}{(x-1)^2}\\)\n     \\(\\frac{Ex+F}{x^2+1}\\)\n    Sprawdź",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie funkcji wymiernych"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/funkcje-wymierne.html#zadania-do-wykonania",
+    "href": "06-rachunek-calkowy/funkcje-wymierne.html#zadania-do-wykonania",
+    "title": "Całkowanie funkcji wymiernych",
+    "section": "Zadania do wykonania",
+    "text": "Zadania do wykonania\n\nRozłóż \\(\\frac{1}{(x-1)(x+3)}\\) na ułamki proste i oblicz całkę nieoznaczoną. Podaj przedziały, na których obowiązuje wzór.\nPodziel licznik przez mianownik w wyrażeniu \\(\\frac{x^2+1}{x-2}\\), a następnie oblicz jego całkę nieoznaczoną.\nRozłóż \\(\\frac{1}{x(x+1)^2}\\) na ułamki proste, uwzględniając składniki z mianownikami \\(x+1\\) i \\((x+1)^2\\). Oblicz całkę nieoznaczoną.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całkowanie funkcji wymiernych"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-oznaczona.html",
+    "href": "06-rachunek-calkowy/calka-oznaczona.html",
+    "title": "Całka oznaczona Riemanna",
+    "section": "",
+    "text": "Od prostokątów do granicy\nNa przykład dla \\(f(x)=x\\) na \\([0,2]\\) możemy więc użyć równych odcinków długości \\(2/n\\) i prawych końców \\(2i/n\\). Odpowiadająca suma ma postać\n\\[\n\\sum_{i=1}^n\\frac{2i}{n}\\frac{2}{n}\n=\\frac{4}{n^2}\\cdot\\frac{n(n+1)}2\n=2+\\frac{2}{n}\\longrightarrow 2.\n\\]",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całka oznaczona Riemanna"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-oznaczona.html#od-prostokątów-do-granicy",
+    "href": "06-rachunek-calkowy/calka-oznaczona.html#od-prostokątów-do-granicy",
+    "title": "Całka oznaczona Riemanna",
+    "section": "",
+    "text": "Definicja. Suma Riemanna\nDla podziału \\(P\\) przedziału \\([a,b]\\) na odcinki wyznaczone przez \\(a=x_0&lt;x_1&lt;\\dots&lt;x_n=b\\) wybieramy punkt \\(\\xi_i\\in[x_{i-1},x_i]\\) na każdym odcinku. Suma Riemanna to\n\\[\nS(P,\\xi)=\\sum_{i=1}^{n}f(\\xi_i)(x_i-x_{i-1}).\n\\]\nPrzykład. Dla \\(f(x)=x\\) na \\([0,2]\\) wybieramy dwa odcinki długości \\(1\\) i bierzemy ich prawe końce. Otrzymujemy \\(1\\cdot 1+2\\cdot 1=3\\).\n\n\nDefinicja. Całka oznaczona Riemanna\nFunkcja ograniczona \\(f\\) jest całkowalna w sensie Riemanna na \\([a,b]\\), gdy sumy \\(S(P,\\xi)\\) mają wspólną granicę przy \\(\\max_i(x_i-x_{i-1})\\to0\\), niezależnie od podziałów i wyboru punktów \\(\\xi_i\\). Tę granicę oznaczamy \\(\\int_a^b f(x)\\,dx\\).\nPrzykład. Dla \\(f(x)=3\\) na \\([0,2]\\) każda suma wynosi \\(3(2-0)=6\\). Zatem \\(\\int_0^2 3\\,dx=6\\).\n\n\nTwierdzenie. Całkowalność funkcji ciągłych\nKażda funkcja ciągła na przedziale domkniętym i ograniczonym \\([a,b]\\) jest na nim całkowalna w sensie Riemanna.\n\n\n\n\nInteraktywny wykres sumy Riemanna\nZmień liczbę prostokątów suwakiem. Dzielimy \\([0,2]\\) na \\(n\\) równych podprzedziałów o szerokości \\(\\Delta x=2/n\\). Kropka w lewym górnym rogu każdego prostokąta wskazuje punkt \\((\\xi_i,f(\\xi_i))\\), gdzie \\(\\xi_i=x_{i-1}\\).\n\n  \n    Liczba prostokątów 4\n  \n  \n  \n    Przybliżoną wartość pola podano poniżej wykresu.\n  \n  \n    Pole prostokątów: 1,5. Różnica względem pola pod wykresem: 0,5.\n  \n  Pole pod wykresem f(x) = x na [0, 2] wynosi 2.\n\n\n\nDla jednego prostokąta lewy koniec to \\(0\\), więc jego wysokość i pole wynoszą \\(0\\). Wraz ze wzrostem \\(n\\) suma pól zbliża się do \\(2\\) od dołu.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całka oznaczona Riemanna"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-oznaczona.html#własności-całki-oznaczonej",
+    "href": "06-rachunek-calkowy/calka-oznaczona.html#własności-całki-oznaczonej",
+    "title": "Całka oznaczona Riemanna",
+    "section": "Własności całki oznaczonej",
+    "text": "Własności całki oznaczonej\n\nTwierdzenie. Liniowość, addytywność i monotoniczność\nDla funkcji całkowalnych \\(f,g\\), liczb \\(\\alpha,\\beta\\in\\mathbb R\\) i \\(c\\in[a,b]\\) zachodzą wzory\n\\[\n\\int_a^b(\\alpha f+\\beta g)\\,dx\n=\\alpha\\int_a^b f\\,dx+\\beta\\int_a^b g\\,dx,\\qquad\n\\int_a^b f\\,dx=\\int_a^c f\\,dx+\\int_c^b f\\,dx.\n\\]\nJeśli \\(f(x)\\le g(x)\\) na \\([a,b]\\), to \\(\\int_a^b f\\,dx\\le\\int_a^b g\\,dx\\).\n\nPrzyjmujemy \\(\\int_a^a f(x)\\,dx=0\\) i \\(\\int_b^a f(x)\\,dx=-\\int_a^b f(x)\\,dx\\). Dla funkcji ciągłej części wykresu położone nad osią \\(x\\) wnoszą do całki wkład dodatni, a części poniżej osi wkład ujemny.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całka oznaczona Riemanna"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-oznaczona.html#ćwiczenia-interaktywne",
+    "href": "06-rachunek-calkowy/calka-oznaczona.html#ćwiczenia-interaktywne",
+    "title": "Całka oznaczona Riemanna",
+    "section": "Ćwiczenia interaktywne",
+    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Ile wynosi suma Riemanna dla \\(f(x)=x^2\\) na \\([0,3]\\), jeśli wybieramy trzy równe podprzedziały i ich lewe końce?\n     \\(14\\)\n     \\(9\\)\n     \\(5\\)\n    Sprawdź\n    \n  \n\n  \n    Rozważ \\(f(x)=x^2\\) na \\([0,3]\\) i podział \\(0,1,2,3\\). Zaznacz wszystkie poprawne stwierdzenia.\n     Maksymalna długość podprzedziału wynosi \\(1\\).\n     Suma z prawych końców wynosi \\(14\\).\n     Suma z lewych końców i suma z prawych końców są równe.\n     Punkt \\(\\xi_2\\) można wybrać jako \\(2{,}5\\).\n    Sprawdź",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całka oznaczona Riemanna"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calka-oznaczona.html#zadania-do-wykonania",
+    "href": "06-rachunek-calkowy/calka-oznaczona.html#zadania-do-wykonania",
+    "title": "Całka oznaczona Riemanna",
+    "section": "Zadania do wykonania",
+    "text": "Zadania do wykonania\n\nDla \\(f(x)=x+1\\) na \\([0,3]\\) oblicz sumę Riemanna dla trzech równych odcinków. Najpierw wybierz lewe końce, a potem prawe końce. Porównaj wyniki.\nOblicz \\(\\int_0^1 2x\\,dx\\) jako granicę sum Riemanna. Użyj \\(n\\) równych odcinków i ich prawych końców.\nNiech \\(f\\) będzie całkowalna na \\([0,3]\\), a \\(\\int_0^1 f(x)\\,dx=2\\) i \\(\\int_0^3 f(x)\\,dx=5\\). Oblicz \\(\\int_3^1 f(x)\\,dx\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całka oznaczona Riemanna"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/twierdzenie-podstawowe.html",
+    "href": "06-rachunek-calkowy/twierdzenie-podstawowe.html",
+    "title": "Podstawowe twierdzenie rachunku całkowego",
+    "section": "",
+    "text": "Podstawienie i całkowanie przez części z granicami\nPrzykład. Pochodna funkcji \\(A(x)=\\int_0^x \\cos(t^2)\\,dt\\) dla \\(0&lt;x&lt;1\\) wynosi \\(\\cos(x^2)\\).\nPrzykład. \\(\\int_1^3 2x\\,dx=[x^2]_1^3=9-1=8\\). Wybieramy jedną funkcję pierwotną. Dodanie do niej stałej nie zmienia różnicy wartości na końcach przedziału.\nPrzykład. W całce \\(\\int_0^1 2xe^{x^2+1}\\,dx\\) bierzemy \\(u=x^2+1\\). Końcom \\(x=0\\) i \\(x=1\\) odpowiadają \\(u=1\\) i \\(u=2\\), zatem wynik to \\(\\int_1^2 e^u\\,du=e^2-e\\).\nPrzykład. Dla \\(u=x\\) i \\(v=e^x\\) mamy \\(\\int_0^1 xe^x\\,dx=[xe^x]_0^1-\\int_0^1 e^x\\,dx=e-(e-1)=1\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Podstawowe twierdzenie rachunku całkowego"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/twierdzenie-podstawowe.html#podstawienie-i-całkowanie-przez-części-z-granicami",
+    "href": "06-rachunek-calkowy/twierdzenie-podstawowe.html#podstawienie-i-całkowanie-przez-części-z-granicami",
+    "title": "Podstawowe twierdzenie rachunku całkowego",
+    "section": "",
+    "text": "Twierdzenie. Podstawienie w całce oznaczonej\nJeśli \\(g\\) ma ciągłą pochodną na \\([a,b]\\), a \\(f\\) jest ciągła na przedziale zawierającym wartości \\(g\\) na \\([a,b]\\), to\n\\[\n\\int_a^b f(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)} f(u)\\,du.\n\\]\n\n\n\nTwierdzenie. Całkowanie przez części w całce oznaczonej\nJeśli \\(u,v\\) mają ciągłe pochodne na \\([a,b]\\), to\n\\[\n\\int_a^b u(x)v'(x)\\,dx\n=\\bigl[u(x)v(x)\\bigr]_a^b-\\int_a^b u'(x)v(x)\\,dx.\n\\]",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Podstawowe twierdzenie rachunku całkowego"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/twierdzenie-podstawowe.html#ćwiczenia-interaktywne",
+    "href": "06-rachunek-calkowy/twierdzenie-podstawowe.html#ćwiczenia-interaktywne",
+    "title": "Podstawowe twierdzenie rachunku całkowego",
+    "section": "Ćwiczenia interaktywne",
+    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Oblicz w pamięci \\(\\int_1^2 3x^2\\,dx\\).\n     \\(7\\)\n     \\(8\\)\n     \\(9\\)\n    Sprawdź\n    \n  \n\n  \n    Dla \\(A(x)=\\int_x^1 (1+t^2)\\,dt\\) zaznacz wszystkie poprawne stwierdzenia.\n     \\(A'(x)=1+x^2\\)\n     \\(A'(x)=-(1+x^2)\\)\n     \\(A(1)=1\\)\n     \\(A(1)=0\\)\n    Sprawdź",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Podstawowe twierdzenie rachunku całkowego"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/twierdzenie-podstawowe.html#zadania-do-wykonania",
+    "href": "06-rachunek-calkowy/twierdzenie-podstawowe.html#zadania-do-wykonania",
+    "title": "Podstawowe twierdzenie rachunku całkowego",
+    "section": "Zadania do wykonania",
+    "text": "Zadania do wykonania\n\nWyznacz pochodną funkcji \\(A(x)=\\int_0^x (1+t^4)\\,dt\\) dla \\(0&lt;x&lt;2\\).\nOblicz \\(\\int_1^2(3x^2-2)\\,dx\\) ze wzoru Newtona–Leibniza. Następnie oblicz \\(\\int_0^1\\frac{2x}{1+x^2}\\,dx\\) przez podstawienie i zapisz nowe granice.\nOblicz \\(\\int_0^1 xe^{2x}\\,dx\\) przez części. Zapisz osobno wyrażenie obliczane na końcach przedziału i pozostałą całkę.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Podstawowe twierdzenie rachunku całkowego"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zastosowania.html",
+    "href": "06-rachunek-calkowy/zastosowania.html",
+    "title": "Zastosowania całki oznaczonej",
+    "section": "",
+    "text": "Pole między wykresami\nPrzykład. Na \\([0,1]\\) zachodzi \\(x\\ge x^2\\). Pole między wykresami \\(y=x\\) i \\(y=x^2\\) wynosi\n\\[\nP=\\int_0^1(x-x^2)\\,dx\n=\\left[\\frac{x^2}{2}-\\frac{x^3}{3}\\right]_0^1=\\frac16.\n\\]\nPrzykład ze zmianą znaku. Na \\([-1,1]\\) całka z \\(f(x)=x\\) wynosi \\(0\\), bo wkłady dwóch części się znoszą. Pole między wykresem a osią \\(x\\) wynosi \\(\\int_{-1}^1|x|\\,dx=1\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zastosowania całki oznaczonej"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zastosowania.html#pole-między-wykresami",
+    "href": "06-rachunek-calkowy/zastosowania.html#pole-między-wykresami",
+    "title": "Zastosowania całki oznaczonej",
+    "section": "",
+    "text": "Twierdzenie. Pole obszaru między wykresami\nDla funkcji ciągłych \\(f\\) i \\(g\\) na \\([a,b]\\) pole obszaru między ich wykresami ograniczonego prostymi \\(x=a\\) i \\(x=b\\) wynosi\n\\[\nP=\\int_a^b |f(x)-g(x)|\\,dx.\n\\]\nJeśli wykresy się przecinają, można podzielić przedział w punktach przecięcia i w każdym odcinku odjąć funkcję dolną od górnej.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zastosowania całki oznaczonej"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zastosowania.html#objętość-bryły-obrotowej",
+    "href": "06-rachunek-calkowy/zastosowania.html#objętość-bryły-obrotowej",
+    "title": "Zastosowania całki oznaczonej",
+    "section": "Objętość bryły obrotowej",
+    "text": "Objętość bryły obrotowej\n\nTwierdzenie. Metoda krążków\nJeśli \\(f\\) jest ciągła i nieujemna na \\([a,b]\\), to obrót obszaru \\(0\\le y\\le f(x)\\) wokół osi \\(x\\) daje bryłę o objętości\n\\[\nV=\\pi\\int_a^b f(x)^2\\,dx.\n\\]\n\nPrzykład. Obrót obszaru pod wykresem \\(y=x\\) na \\([0,2]\\) daje stożek o wysokości \\(2\\) i promieniu podstawy \\(2\\). Przekrój przy danym \\(x\\) ma pole \\(\\pi x^2\\), więc \\(V=\\pi\\int_0^2 x^2\\,dx=8\\pi/3\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zastosowania całki oznaczonej"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zastosowania.html#ćwiczenia-interaktywne",
+    "href": "06-rachunek-calkowy/zastosowania.html#ćwiczenia-interaktywne",
+    "title": "Zastosowania całki oznaczonej",
+    "section": "Ćwiczenia interaktywne",
+    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Jakie jest pole obszaru między wykresami \\(y=3\\) i \\(y=x\\) na \\([0,2]\\)?\n     \\(2\\)\n     \\(4\\)\n     \\(6\\)\n    Sprawdź\n    \n  \n\n  \n    Rozważ obszar pod wykresem \\(y=x\\) na \\([0,3]\\) i bryłę otrzymaną po jego obrocie wokół osi \\(x\\). Zaznacz wszystkie poprawne wzory.\n     Pole obszaru to \\(\\int_0^3 x\\,dx\\).\n     Objętość bryły to \\(\\pi\\int_0^3 x\\,dx\\).\n     Objętość bryły to \\(\\pi\\int_0^3 x^2\\,dx\\).\n     Pole przekroju bryły przy danym \\(x\\) to \\(2\\pi x\\).\n    Sprawdź",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zastosowania całki oznaczonej"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zastosowania.html#zadania-do-wykonania",
+    "href": "06-rachunek-calkowy/zastosowania.html#zadania-do-wykonania",
+    "title": "Zastosowania całki oznaczonej",
+    "section": "Zadania do wykonania",
+    "text": "Zadania do wykonania\n\nOblicz pole obszaru między wykresami \\(y=2x\\) i \\(y=x^2\\) na \\([0,2]\\). Ustal, który wykres jest wyżej wewnątrz tego przedziału.\nOblicz pole obszaru między wykresami \\(y=x^2\\) i \\(y=1\\) na \\([0,2]\\). Zacznij od wyznaczenia punktu przecięcia wykresów.\nOblicz objętość bryły powstałej przez obrót obszaru pod wykresem \\(y=\\sqrt{x}\\) na \\([0,4]\\) wokół osi \\(x\\). Zapisz pole krążka przy danym \\(x\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zastosowania całki oznaczonej"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calki-niewlasciwe.html",
+    "href": "06-rachunek-calkowy/calki-niewlasciwe.html",
+    "title": "Całki niewłaściwe",
+    "section": "",
+    "text": "Ćwiczenia interaktywne\nCałka niewłaściwa pojawia się na przykład wtedy, gdy przedział jest nieskończony lub funkcja rośnie bez ograniczenia przy jednym z końców. W obu sytuacjach najpierw obliczamy całkę na zwykłym przedziale, a potem przechodzimy do granicy.\nDla porównania \\(\\int_1^R \\frac{dx}{x}=\\ln R\\to+\\infty\\), więc \\(\\int_1^\\infty \\frac{dx}{x}\\) jest rozbieżna.\nPrzy osobliwości w środku przedziału rozbijamy całkę w punkcie osobliwym i badamy obie granice osobno. Na przykład \\(\\int_{-1}^1 \\frac{dx}{x}\\) jest rozbieżna, ponieważ żadna z całek jednostronnych przy \\(0\\) nie ma skończonej granicy. Tak samo na całej prostej badamy osobno lewy i prawy ogon.\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całki niewłaściwe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calki-niewlasciwe.html#ćwiczenia-interaktywne",
+    "href": "06-rachunek-calkowy/calki-niewlasciwe.html#ćwiczenia-interaktywne",
+    "title": "Całki niewłaściwe",
+    "section": "",
+    "text": "Ile wynosi \\(\\int_2^\\infty \\frac{dx}{x^2}\\)?\n     \\(0\\)\n     \\(1\\)\n     \\(\\frac12\\)\n    Sprawdź\n    \n  \n\n  \n    Zaznacz wszystkie całki zbieżne.\n     \\(\\int_0^1 x^{-1/3}\\,dx\\)\n     \\(\\int_0^1 \\frac{dx}{x}\\)\n     \\(\\int_1^\\infty x^{-3/2}\\,dx\\)\n     \\(\\int_1^\\infty x^{-1/2}\\,dx\\)\n    Sprawdź",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całki niewłaściwe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/calki-niewlasciwe.html#zadania-do-wykonania",
+    "href": "06-rachunek-calkowy/calki-niewlasciwe.html#zadania-do-wykonania",
+    "title": "Całki niewłaściwe",
+    "section": "Zadania do wykonania",
+    "text": "Zadania do wykonania\n\nZapisz \\(\\int_0^\\infty e^{-2x}\\,dx\\) jako granicę całek na przedziałach skończonych i oblicz tę granicę.\nZbadaj zbieżność \\(\\int_0^1 x^{-2/3}\\,dx\\) oraz \\(\\int_0^1 x^{-2}\\,dx\\). Wyznacz wartość każdej całki zbieżnej.\nRozbij \\(\\int_{-1}^1 \\frac{dx}{\\sqrt{|x|}}\\) w punkcie \\(x=0\\). Oblicz obie granice jednostronne i wyznacz wartość całki, jeśli jest zbieżna.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Całki niewłaściwe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html",
+    "href": "06-rachunek-calkowy/zadania.html",
+    "title": "Zadania powtórzeniowe",
+    "section": "",
+    "text": "Funkcja pierwotna i całka nieoznaczona\nOdpowiedzi",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html#funkcja-pierwotna-i-całka-nieoznaczona",
+    "href": "06-rachunek-calkowy/zadania.html#funkcja-pierwotna-i-całka-nieoznaczona",
+    "title": "Zadania powtórzeniowe",
+    "section": "",
+    "text": "Oblicz \\(\\int (4x^3-3\\sin x)\\,dx\\) i sprawdź wynik przez różniczkowanie.\nWyznacz funkcję pierwotną \\(f(x)=e^x+2x\\) spełniającą \\(F(0)=3\\).\nNa \\((0,\\infty)\\) oblicz \\(\\int\\left(x^{-1/2}+\\frac{2}{x}\\right)\\,dx\\).\n\n\n\n\\(x^4+3\\cos x+C\\).\n\\(F(x)=e^x+x^2+2\\).\n\\(2\\sqrt{x}+2\\ln x+C\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html#całkowanie-przez-podstawienie",
+    "href": "06-rachunek-calkowy/zadania.html#całkowanie-przez-podstawienie",
+    "title": "Zadania powtórzeniowe",
+    "section": "Całkowanie przez podstawienie",
+    "text": "Całkowanie przez podstawienie\n\nOblicz \\(\\int (1+4x)^5\\,dx\\) przez podstawienie.\nOblicz \\(\\int \\frac{2x}{1+x^2}\\,dx\\) przez podstawienie.\nOblicz \\(\\int \\frac{e^x}{\\sqrt{1+e^x}}\\,dx\\) i sprawdź wynik przez różniczkowanie.\n\nOdpowiedzi\n\n\\(\\frac{(1+4x)^6}{24}+C\\), po podstawieniu \\(u=1+4x\\).\n\\(\\ln(1+x^2)+C\\), po podstawieniu \\(u=1+x^2\\).\n\\(2\\sqrt{1+e^x}+C\\), po podstawieniu \\(u=1+e^x\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html#całkowanie-przez-części",
+    "href": "06-rachunek-calkowy/zadania.html#całkowanie-przez-części",
+    "title": "Zadania powtórzeniowe",
+    "section": "Całkowanie przez części",
+    "text": "Całkowanie przez części\n\nOblicz \\(\\int x\\cos x\\,dx\\) przez części.\nOblicz \\(\\int \\ln(2x)\\,dx\\) na \\((0,\\infty)\\), traktując funkcję podcałkową jako iloczyn \\(\\ln(2x)\\cdot 1\\).\nOblicz \\(\\int x^2\\sin x\\,dx\\), stosując całkowanie przez części dwukrotnie.\n\nOdpowiedzi\n\n\\(x\\sin x+\\cos x+C\\).\n\\(x\\ln(2x)-x+C\\).\n\\(-x^2\\cos x+2x\\sin x+2\\cos x+C\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html#całkowanie-funkcji-wymiernych",
+    "href": "06-rachunek-calkowy/zadania.html#całkowanie-funkcji-wymiernych",
+    "title": "Zadania powtórzeniowe",
+    "section": "Całkowanie funkcji wymiernych",
+    "text": "Całkowanie funkcji wymiernych\n\nRozłóż na ułamki proste \\(\\frac{1}{x(x+2)}\\), a następnie znajdź całkę nieoznaczoną.\nOblicz \\(\\int \\frac{x^2+3}{x+1}\\,dx\\). Zacznij od dzielenia wielomianów i podaj przedziały, na których obowiązuje wzór.\nRozłóż \\(\\frac{x^2+x+2}{x(1+x^2)}\\) na ułamki proste. Oblicz całkę nieoznaczoną.\n\nOdpowiedzi\n\n\\(\\frac12\\ln|x|-\\frac12\\ln|x+2|+C\\), osobno na każdym przedziale dziedziny.\n\\(\\frac{x^2}{2}-x+4\\ln|x+1|+C\\) na każdym z przedziałów \\((-\\infty,-1)\\) i \\((-1,\\infty)\\).\nRozkład to \\(\\frac{2}{x}+\\frac{1-x}{1+x^2}\\). Całka wynosi \\(2\\ln|x|+\\arctan x-\\frac12\\ln(1+x^2)+C\\) na każdym z przedziałów dziedziny.",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html#całka-oznaczona-riemanna",
+    "href": "06-rachunek-calkowy/zadania.html#całka-oznaczona-riemanna",
+    "title": "Zadania powtórzeniowe",
+    "section": "Całka oznaczona Riemanna",
+    "text": "Całka oznaczona Riemanna\n\nDla \\(f(x)=x^2\\) na \\([0,2]\\) oblicz sumy Riemanna z lewymi i prawymi końcami podprzedziałów podziału \\(0,1,2\\).\nOblicz \\(\\int_0^2(1+x)\\,dx\\) jako granicę sum Riemanna. Użyj \\(n\\) równych podprzedziałów i ich prawych końców.\nNiech \\(f\\) i \\(g\\) będą całkowalne na \\([0,4]\\). Wiadomo, że \\(\\int_0^4 f(x)\\,dx=7\\), \\(\\int_0^1 f(x)\\,dx=2\\) i \\(\\int_1^4 g(x)\\,dx=3\\). Oblicz \\(\\int_4^1(2f(x)-g(x))\\,dx\\).\n\nOdpowiedzi\n\nSuma z lewymi końcami wynosi \\(1\\), a z prawymi \\(5\\).\nSuma z prawymi końcami wynosi \\(4+2/n\\). Jej granica to \\(4\\).\n\\(-7\\). Addytywność daje \\(\\int_1^4 f(x)\\,dx=5\\), więc całka z \\(2f-g\\) od \\(1\\) do \\(4\\) wynosi \\(7\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html#podstawowe-twierdzenie-rachunku-całkowego",
+    "href": "06-rachunek-calkowy/zadania.html#podstawowe-twierdzenie-rachunku-całkowego",
+    "title": "Zadania powtórzeniowe",
+    "section": "Podstawowe twierdzenie rachunku całkowego",
+    "text": "Podstawowe twierdzenie rachunku całkowego\n\nWyznacz pochodną \\(G(x)=\\int_1^{x^2}e^{-t^2}\\,dt\\) dla \\(1&lt;x&lt;2\\).\nOblicz \\(\\int_0^1 2x\\cos(x^2)\\,dx\\) i zapisz nowe granice całkowania.\nOblicz \\(\\int_0^\\pi x\\sin x\\,dx\\) przez części.\n\nOdpowiedzi\n\n\\(G'(x)=2xe^{-x^4}\\), po zastosowaniu twierdzenia i reguły łańcuchowej.\n\\(\\int_0^1\\cos u\\,du=\\sin 1\\). Po podstawieniu \\(u=x^2\\) nowe granice również wynoszą \\(0\\) i \\(1\\).\n\\(\\pi\\), ponieważ \\([-x\\cos x]_0^\\pi=\\pi\\) oraz \\(\\int_0^\\pi\\cos x\\,dx=0\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html#zastosowania-całki-oznaczonej",
+    "href": "06-rachunek-calkowy/zadania.html#zastosowania-całki-oznaczonej",
+    "title": "Zadania powtórzeniowe",
+    "section": "Zastosowania całki oznaczonej",
+    "text": "Zastosowania całki oznaczonej\n\nOblicz pole między prostą \\(y=2-x\\) i osią \\(x\\) na \\([0,3]\\).\nWyznacz punkty przecięcia wykresów \\(y=x^2\\) i \\(y=2-x\\). Oblicz pole obszaru ograniczonego przez te wykresy.\nOblicz objętość bryły powstałej przez obrót obszaru \\(0\\le y\\le x^2\\) dla \\(0\\le x\\le1\\) wokół osi \\(x\\).\n\nOdpowiedzi\n\n\\(\\frac52\\). Podziel całkę z \\(|2-x|\\) w punkcie \\(x=2\\).\nPunkty przecięcia to \\((-2,4)\\) i \\((1,1)\\). Pole wynosi \\(\\int_{-2}^1(2-x-x^2)\\,dx=\\frac92\\).\n\\(\\pi\\int_0^1 x^4\\,dx=\\frac{\\pi}{5}\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zadania.html#całki-niewłaściwe",
+    "href": "06-rachunek-calkowy/zadania.html#całki-niewłaściwe",
+    "title": "Zadania powtórzeniowe",
+    "section": "Całki niewłaściwe",
+    "text": "Całki niewłaściwe\n\nRozstrzygnij zbieżność \\(\\int_1^\\infty \\frac{dx}{x^3}\\) i oblicz jej wartość, jeśli jest zbieżna.\nZbadaj zbieżność \\(\\int_0^1 \\frac{dx}{1-x}\\). Zapisz granicę całek kończących się w \\(1-\\varepsilon\\).\nOblicz \\(\\int_{-\\infty}^{\\infty}\\frac{dx}{1+x^2}\\), badając osobno granice po obu stronach zera.\n\nOdpowiedzi\n\nCałka jest zbieżna i wynosi \\(\\frac12\\). Całka od \\(1\\) do \\(R\\) wynosi \\(\\frac12-\\frac{1}{2R^2}\\).\nCałka jest rozbieżna, ponieważ \\(\\int_0^{1-\\varepsilon}\\frac{dx}{1-x}=-\\ln\\varepsilon\\to+\\infty\\).\nCałka jest zbieżna i wynosi \\(\\pi\\). Każda z dwóch całek ma wartość \\(\\pi/2\\), wyznaczoną ze wzoru z funkcją \\(\\arctan\\).",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Zadania powtórzeniowe"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zrodla.html",
+    "href": "06-rachunek-calkowy/zrodla.html",
+    "title": "Źródła i materiały uzupełniające",
+    "section": "",
+    "text": "Podręczniki i zbiory zadań",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Źródła i materiały uzupełniające"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zrodla.html#podręczniki-i-zbiory-zadań",
+    "href": "06-rachunek-calkowy/zrodla.html#podręczniki-i-zbiory-zadań",
+    "title": "Źródła i materiały uzupełniające",
+    "section": "",
+    "text": "G. M. Fichtenholz, Rachunek różniczkowy i całkowy, t. 2, Wydawnictwo Naukowe PWN. Szczegółowy wykład o całkach nieoznaczonych, oznaczonych i niewłaściwych oraz zastosowaniach całki. Spis treści w Bibliotece Politechniki Krakowskiej\nWłodzimierz Krysicki, Lech Włodarski, Analiza matematyczna w zadaniach, cz. 1, Wydawnictwo Naukowe PWN. Zbiór zadań obejmujący całki funkcji jednej zmiennej. Opis wydawcy\nMarian Gewert, Zbigniew Skoczylas, Analiza matematyczna 1. Definicje, twierdzenia, wzory, Oficyna Wydawnicza GiS. Podręcznik do powtórki teorii i wzorów rachunku całkowego. Opis wydawcy\nMarian Gewert, Zbigniew Skoczylas, Analiza matematyczna 1. Przykłady i zadania, Oficyna Wydawnicza GiS. Rozwiązane przykłady i zadania do samodzielnej pracy. Opis wydawcy",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Źródła i materiały uzupełniające"
+    ]
+  },
+  {
+    "objectID": "06-rachunek-calkowy/zrodla.html#podręczniki-openstax",
+    "href": "06-rachunek-calkowy/zrodla.html#podręczniki-openstax",
+    "title": "Źródła i materiały uzupełniające",
+    "section": "Podręczniki OpenStax",
+    "text": "Podręczniki OpenStax\n\nCalculus, Volume 1. Funkcje pierwotne (§4.10), podstawowe twierdzenie (§5.3), pola (§6.1) i objętości (§6.2).\nCalculus, Volume 2. Całka oznaczona (§1.2), podstawienie (§1.5), całkowanie przez części (§3.1), ułamki proste (§3.4) i całki niewłaściwe (§3.7).\n\nPrzykłady i zadania w module opracowano na potrzeby kursu.\nWróć do planu modułu 06 · Strona główna książki",
+    "crumbs": [
+      "6 Rachunek całkowy",
+      "Źródła i materiały uzupełniające"
+    ]
+  }
+]
