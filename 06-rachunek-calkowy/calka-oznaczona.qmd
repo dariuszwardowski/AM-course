@@ -1,0 +1,209 @@
+# Całka oznaczona Riemanna {.unnumbered}
+
+## Od prostokątów do granicy
+
+::: {.integral-definition}
+**Definicja. Suma Riemanna**
+
+Dla podziału $P$ przedziału $[a,b]$ na odcinki wyznaczone przez $a=x_0<x_1<\dots<x_n=b$ wybieramy punkt $\xi_i\in[x_{i-1},x_i]$ na każdym odcinku. Suma Riemanna to
+
+$$
+S(P,\xi)=\sum_{i=1}^{n}f(\xi_i)(x_i-x_{i-1}).
+$$
+
+**Przykład.** Dla $f(x)=x$ na $[0,2]$ wybieramy dwa odcinki długości $1$ i bierzemy ich prawe końce. Otrzymujemy $1\cdot 1+2\cdot 1=3$.
+:::
+
+::: {.integral-definition}
+**Definicja. Całka oznaczona Riemanna**
+
+Funkcja ograniczona $f$ jest całkowalna w sensie Riemanna na $[a,b]$, gdy sumy $S(P,\xi)$ mają wspólną granicę przy $\max_i(x_i-x_{i-1})\to0$, niezależnie od podziałów i wyboru punktów $\xi_i$. Tę granicę oznaczamy $\int_a^b f(x)\,dx$.
+
+**Przykład.** Dla $f(x)=3$ na $[0,2]$ każda suma wynosi $3(2-0)=6$. Zatem $\int_0^2 3\,dx=6$.
+:::
+
+::: {.integral-theorem}
+**Twierdzenie. Całkowalność funkcji ciągłych**
+
+Każda funkcja ciągła na przedziale domkniętym i ograniczonym $[a,b]$ jest na nim całkowalna w sensie Riemanna.
+:::
+
+Na przykład dla $f(x)=x$ na $[0,2]$ możemy więc użyć równych odcinków długości $2/n$ i prawych końców $2i/n$. Odpowiadająca suma ma postać
+
+$$
+\sum_{i=1}^n\frac{2i}{n}\frac{2}{n}
+=\frac{4}{n^2}\cdot\frac{n(n+1)}2
+=2+\frac{2}{n}\longrightarrow 2.
+$$
+
+### Interaktywny wykres sumy Riemanna
+
+Zmień liczbę prostokątów suwakiem. Dzielimy $[0,2]$ na $n$ równych podprzedziałów o szerokości $\Delta x=2/n$. Kropka w lewym górnym rogu każdego prostokąta wskazuje punkt $(\xi_i,f(\xi_i))$, gdzie $\xi_i=x_{i-1}$.
+
+~~~{=html}
+<figure class="border rounded p-3 my-3" id="wykres-riemanna">
+  <label class="form-label fw-semibold" for="liczba-prostokatow">
+    Liczba prostokątów <span class="ms-2" data-count>4</span>
+  </label>
+  <input class="form-range" id="liczba-prostokatow" type="range"
+         min="1" max="50" step="1" value="4" aria-describedby="opis-wykresu">
+  <canvas class="d-block w-100 bg-white rounded my-2" style="height: clamp(240px, 45vw, 360px)"
+          role="img" aria-label="Wykres funkcji f(x) = x i prostokątów opartych na lewych końcach podprzedziałów"
+          aria-describedby="opis-wykresu wynik-riemanna">
+    Przybliżoną wartość pola podano poniżej wykresu.
+  </canvas>
+  <output class="d-block fw-semibold mb-1" id="wynik-riemanna" for="liczba-prostokatow" aria-live="polite">
+    Pole prostokątów: 1,5. Różnica względem pola pod wykresem: 0,5.
+  </output>
+  <figcaption id="opis-wykresu">Pole pod wykresem f(x) = x na [0, 2] wynosi 2.</figcaption>
+</figure>
+
+<script>
+(() => {
+  const figure = document.getElementById('wykres-riemanna');
+  const slider = figure.querySelector('input');
+  const canvas = figure.querySelector('canvas');
+  const context = canvas.getContext('2d');
+  const count = figure.querySelector('[data-count]');
+  const result = figure.querySelector('output');
+  const format = new Intl.NumberFormat('pl-PL', { maximumFractionDigits: 4 });
+
+  function draw() {
+    const n = slider.valueAsNumber;
+    const dx = 2 / n;
+    const rectangles = Array.from({ length: n }, (_, index) => {
+      const left = index * dx;
+      return { left, height: left };
+    });
+    const sum = rectangles.reduce((area, rectangle) => area + rectangle.height * dx, 0);
+    count.textContent = n;
+    result.textContent = 'Pole prostokątów: ' + format.format(sum)
+      + '. Różnica względem pola pod wykresem: ' + format.format(2 - sum) + '.';
+
+    if (!context) return;
+
+    const { width, height } = canvas.getBoundingClientRect();
+    const pixelRatio = window.devicePixelRatio || 1;
+    canvas.width = Math.round(width * pixelRatio);
+    canvas.height = Math.round(height * pixelRatio);
+    context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+
+    const leftMargin = 36;
+    const baseline = height - 33;
+    const x = value => leftMargin + value * (width - leftMargin - 26) / 2.16;
+    const y = value => baseline - value * (baseline - 16) / 2.2;
+    const rectangleWidth = x(dx) - x(0);
+
+    function line(x1, y1, x2, y2) {
+      context.beginPath();
+      context.moveTo(x1, y1);
+      context.lineTo(x2, y2);
+      context.stroke();
+    }
+
+    context.font = '14px system-ui, sans-serif';
+    context.strokeStyle = '#dce3eb';
+    context.fillStyle = '#334155';
+    for (const tick of [1, 2]) {
+      line(x(tick), y(0), x(tick), y(2));
+      line(x(0), y(tick), x(2), y(tick));
+      context.fillText(String(tick), x(tick) - 4, y(0) + 19);
+      context.fillText(String(tick), x(0) - 19, y(tick) + 5);
+    }
+    context.fillText('0', x(0) - 15, y(0) + 19);
+
+    context.fillStyle = '#c9def5';
+    context.strokeStyle = '#285a91';
+    for (const rectangle of rectangles) {
+      const top = y(rectangle.height);
+      context.fillRect(x(rectangle.left), top, rectangleWidth, baseline - top);
+      context.strokeRect(x(rectangle.left), top, rectangleWidth, baseline - top);
+    }
+
+    context.strokeStyle = '#526175';
+    context.fillStyle = '#334155';
+    line(x(0), y(0), x(2.16), y(0));
+    line(x(0), y(0), x(0), y(2.2));
+    context.fillText('x', x(2.16) + 7, y(0) + 5);
+    context.fillText('y', x(0) - 5, y(2.2) - 5);
+
+    context.strokeStyle = '#10243e';
+    context.fillStyle = '#10243e';
+    context.lineWidth = 2;
+    line(x(0), y(0), x(2), y(2));
+    context.fillText('f(x) = x', x(2) - 57, y(2) - 9);
+    for (const rectangle of rectangles) {
+      context.beginPath();
+      context.arc(x(rectangle.left), y(rectangle.height), Math.min(3, rectangleWidth / 4), 0, 2 * Math.PI);
+      context.fill();
+    }
+  }
+
+  slider.addEventListener('input', draw);
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(draw);
+    observer.observe(figure);
+  }
+  draw();
+})();
+</script>
+~~~
+
+Dla jednego prostokąta lewy koniec to $0$, więc jego wysokość i pole wynoszą $0$. Wraz ze wzrostem $n$ suma pól zbliża się do $2$ od dołu.
+
+## Własności całki oznaczonej
+
+::: {.integral-theorem}
+**Twierdzenie. Liniowość, addytywność i monotoniczność**
+
+Dla funkcji całkowalnych $f,g$, liczb $\alpha,\beta\in\mathbb R$ i $c\in[a,b]$ zachodzą wzory
+
+$$
+\int_a^b(\alpha f+\beta g)\,dx
+=\alpha\int_a^b f\,dx+\beta\int_a^b g\,dx,\qquad
+\int_a^b f\,dx=\int_a^c f\,dx+\int_c^b f\,dx.
+$$
+
+Jeśli $f(x)\le g(x)$ na $[a,b]$, to $\int_a^b f\,dx\le\int_a^b g\,dx$.
+:::
+
+Przyjmujemy $\int_a^a f(x)\,dx=0$ i $\int_b^a f(x)\,dx=-\int_a^b f(x)\,dx$. Dla funkcji ciągłej części wykresu położone nad osią $x$ wnoszą do całki wkład dodatni, a części poniżej osi wkład ujemny.
+
+## Ćwiczenia interaktywne
+
+W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk **Sprawdź** daje podpowiedź lub wyjaśnienie.
+
+~~~{=html}
+<div data-choice-quiz>
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Każdy podprzedział ma długość 1. Użyj punktów 0, 1, 2."
+            data-explanation="Suma wynosi 0² · 1 + 1² · 1 + 2² · 1 = 5.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Ile wynosi suma Riemanna dla \(f(x)=x^2\) na \([0,3]\), jeśli wybieramy trzy równe podprzedziały i ich lewe końce?</legend>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-riemann-jedna"> \(14\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-riemann-jedna"> \(9\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-riemann-jedna" data-correct> \(5\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Sprawdź szerokość każdego podprzedziału i porównaj wartości funkcji w jego końcach."
+            data-explanation="Podprzedziały mają długość 1. Suma z prawych końców wynosi 1 + 4 + 9 = 14 i jest większa od sumy z lewych końców.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Rozważ \(f(x)=x^2\) na \([0,3]\) i podział \(0,1,2,3\). Zaznacz wszystkie poprawne stwierdzenia.</legend>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-riemann-kilka" data-correct> Maksymalna długość podprzedziału wynosi \(1\).</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-riemann-kilka" data-correct> Suma z prawych końców wynosi \(14\).</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-riemann-kilka"> Suma z lewych końców i suma z prawych końców są równe.</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-riemann-kilka"> Punkt \(\xi_2\) można wybrać jako \(2{,}5\).</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+</div>
+~~~
+
+{{< include _sprawdzanie-quizu.qmd >}}
+
+## Zadania do wykonania
+
+1. Dla $f(x)=x+1$ na $[0,3]$ oblicz sumę Riemanna dla trzech równych odcinków. Najpierw wybierz lewe końce, a potem prawe końce. Porównaj wyniki.
+2. Oblicz $\int_0^1 2x\,dx$ jako granicę sum Riemanna. Użyj $n$ równych odcinków i ich prawych końców.
+3. Niech $f$ będzie całkowalna na $[0,3]$, a $\int_0^1 f(x)\,dx=2$ i $\int_0^3 f(x)\,dx=5$. Oblicz $\int_3^1 f(x)\,dx$.

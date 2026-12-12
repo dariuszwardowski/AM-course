@@ -1,0 +1,77 @@
+# Zastosowania całki oznaczonej {.unnumbered}
+
+## Pole między wykresami
+
+::: {.integral-theorem}
+**Twierdzenie. Pole obszaru między wykresami**
+
+Dla funkcji ciągłych $f$ i $g$ na $[a,b]$ pole obszaru między ich wykresami ograniczonego prostymi $x=a$ i $x=b$ wynosi
+
+$$
+P=\int_a^b |f(x)-g(x)|\,dx.
+$$
+
+Jeśli wykresy się przecinają, można podzielić przedział w punktach przecięcia i w każdym odcinku odjąć funkcję dolną od górnej.
+:::
+
+**Przykład.** Na $[0,1]$ zachodzi $x\ge x^2$. Pole między wykresami $y=x$ i $y=x^2$ wynosi
+
+$$
+P=\int_0^1(x-x^2)\,dx
+=\left[\frac{x^2}{2}-\frac{x^3}{3}\right]_0^1=\frac16.
+$$
+
+**Przykład ze zmianą znaku.** Na $[-1,1]$ całka z $f(x)=x$ wynosi $0$, bo wkłady dwóch części się znoszą. Pole między wykresem a osią $x$ wynosi $\int_{-1}^1|x|\,dx=1$.
+
+## Objętość bryły obrotowej
+
+::: {.integral-theorem}
+**Twierdzenie. Metoda krążków**
+
+Jeśli $f$ jest ciągła i nieujemna na $[a,b]$, to obrót obszaru $0\le y\le f(x)$ wokół osi $x$ daje bryłę o objętości
+
+$$
+V=\pi\int_a^b f(x)^2\,dx.
+$$
+:::
+
+**Przykład.** Obrót obszaru pod wykresem $y=x$ na $[0,2]$ daje stożek o wysokości $2$ i promieniu podstawy $2$. Przekrój przy danym $x$ ma pole $\pi x^2$, więc $V=\pi\int_0^2 x^2\,dx=8\pi/3$.
+
+## Ćwiczenia interaktywne
+
+W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk **Sprawdź** daje podpowiedź lub wyjaśnienie.
+
+~~~{=html}
+<div data-choice-quiz>
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Funkcja górna to 3. Scałkuj różnicę 3 − x od 0 do 2."
+            data-explanation="Pole to całka z 3 − x od 0 do 2, czyli 6 − 2 = 4.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Jakie jest pole obszaru między wykresami \(y=3\) i \(y=x\) na \([0,2]\)?</legend>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-zastosowania-jedna"> \(2\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-zastosowania-jedna" data-correct> \(4\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-zastosowania-jedna"> \(6\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Przy obliczaniu objętości użyj pola krążka o promieniu x."
+            data-explanation="Pole obszaru otrzymujemy z całki z x, a objętość z całki z pola krążka πx².">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Rozważ obszar pod wykresem \(y=x\) na \([0,3]\) i bryłę otrzymaną po jego obrocie wokół osi \(x\). Zaznacz wszystkie poprawne wzory.</legend>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-zastosowania-kilka" data-correct> Pole obszaru to \(\int_0^3 x\,dx\).</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-zastosowania-kilka"> Objętość bryły to \(\pi\int_0^3 x\,dx\).</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-zastosowania-kilka" data-correct> Objętość bryły to \(\pi\int_0^3 x^2\,dx\).</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-zastosowania-kilka"> Pole przekroju bryły przy danym \(x\) to \(2\pi x\).</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+</div>
+~~~
+
+{{< include _sprawdzanie-quizu.qmd >}}
+
+## Zadania do wykonania
+
+1. Oblicz pole obszaru między wykresami $y=2x$ i $y=x^2$ na $[0,2]$. Ustal, który wykres jest wyżej wewnątrz tego przedziału.
+2. Oblicz pole obszaru między wykresami $y=x^2$ i $y=1$ na $[0,2]$. Zacznij od wyznaczenia punktu przecięcia wykresów.
+3. Oblicz objętość bryły powstałej przez obrót obszaru pod wykresem $y=\sqrt{x}$ na $[0,4]$ wokół osi $x$. Zapisz pole krążka przy danym $x$.

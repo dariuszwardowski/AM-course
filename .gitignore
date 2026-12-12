@@ -1,0 +1,5 @@
+/.quarto/
+/_book/
+/vault-obsidian/
+/prompty.md
+**/*.quarto_ipynb

@@ -1,0 +1,26 @@
+~~~{=html}
+<script>
+(() => {
+  for (const question of document.querySelectorAll('[data-choice-quiz] fieldset')) {
+    const feedback = question.querySelector('[role="status"]');
+    const choices = [...question.querySelectorAll('input')];
+
+    question.addEventListener('change', () => {
+      feedback.textContent = '';
+    });
+
+    question.querySelector('[data-check]').addEventListener('click', () => {
+      if (!choices.some(choice => choice.checked)) {
+        feedback.textContent = 'Zaznacz odpowiedź przed sprawdzeniem.';
+        return;
+      }
+
+      const correct = choices.every(choice => choice.checked === choice.hasAttribute('data-correct'));
+      feedback.textContent = correct
+        ? 'Poprawnie. ' + question.dataset.explanation
+        : 'Spróbuj jeszcze raz. ' + question.dataset.hint;
+    });
+  }
+})();
+</script>
+~~~

@@ -1,0 +1,147 @@
+/* Główny baner */
+
+.course-hero {
+    background: linear-gradient(135deg, #10243e, #285a91);
+    color: white;
+    padding: 40px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+}
+
+.course-hero h1 {
+    color: white;
+    font-size: 2.3rem;
+    margin-top: 15px;
+}
+
+.course-university {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.course-symbols {
+    font-family: Georgia, serif;
+    font-size: 2.4rem;
+    color: #a9d1ff;
+    margin: 20px 0;
+}
+
+.course-author {
+    font-size: 0.9rem;
+}
+
+/* Informacje o przedmiocie */
+
+.course-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.stat {
+    border: 1px solid #dce3eb;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+.stat strong {
+    display: block;
+    font-size: 1.8rem;
+    color: #285a91;
+}
+
+/* Kafelki rozdziałów */
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 210px), 1fr)
+    );
+    gap: 18px;
+    margin: 20px 0 30px;
+}
+
+.course-card {
+    display: block;
+    position: relative;
+    border: 1px solid #dce3eb;
+    border-radius: 12px;
+    padding: 22px;
+    background: #ffffff;
+    color: #1e293b;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+a.course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+    border-color: #285a91;
+    color: #1e293b;
+}
+
+.module-number {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    color: #64748b;
+}
+
+.module-symbol {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    color: #285a91;
+    margin: 8px 0;
+}
+
+.course-card h3 {
+    font-size: 1.1rem;
+    margin: 8px 0;
+}
+
+.course-card p {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-bottom: 0;
+}
+
+/* Definicje i twierdzenia w module całkowym */
+
+.integral-definition,
+.integral-theorem {
+    margin: 1.25rem 0;
+    padding: 0.9rem 1rem;
+    border-inline-start: 4px solid;
+    border-radius: 0.35rem;
+    overflow-x: auto;
+}
+
+.integral-definition {
+    background: #eaf2fc;
+    border-color: #285a91;
+    color: #10243e;
+}
+
+.integral-theorem {
+    background: #edf2ef;
+    border-color: #557367;
+    color: #253e34;
+}
+
+.integral-definition > :last-child,
+.integral-theorem > :last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 500px) {
+    .course-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .course-hero {
+        padding: 24px;
+    }
+}

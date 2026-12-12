@@ -1,0 +1,97 @@
+# Zadania powtórzeniowe {.unnumbered}
+
+## Funkcja pierwotna i całka nieoznaczona
+
+1. Oblicz $\int (4x^3-3\sin x)\,dx$ i sprawdź wynik przez różniczkowanie.
+2. Wyznacz funkcję pierwotną $f(x)=e^x+2x$ spełniającą $F(0)=3$.
+3. Na $(0,\infty)$ oblicz $\int\left(x^{-1/2}+\frac{2}{x}\right)\,dx$.
+
+**Odpowiedzi**
+
+1. $x^4+3\cos x+C$.
+2. $F(x)=e^x+x^2+2$.
+3. $2\sqrt{x}+2\ln x+C$.
+
+## Całkowanie przez podstawienie
+
+1. Oblicz $\int (1+4x)^5\,dx$ przez podstawienie.
+2. Oblicz $\int \frac{2x}{1+x^2}\,dx$ przez podstawienie.
+3. Oblicz $\int \frac{e^x}{\sqrt{1+e^x}}\,dx$ i sprawdź wynik przez różniczkowanie.
+
+**Odpowiedzi**
+
+1. $\frac{(1+4x)^6}{24}+C$, po podstawieniu $u=1+4x$.
+2. $\ln(1+x^2)+C$, po podstawieniu $u=1+x^2$.
+3. $2\sqrt{1+e^x}+C$, po podstawieniu $u=1+e^x$.
+
+## Całkowanie przez części
+
+1. Oblicz $\int x\cos x\,dx$ przez części.
+2. Oblicz $\int \ln(2x)\,dx$ na $(0,\infty)$, traktując funkcję podcałkową jako iloczyn $\ln(2x)\cdot 1$.
+3. Oblicz $\int x^2\sin x\,dx$, stosując całkowanie przez części dwukrotnie.
+
+**Odpowiedzi**
+
+1. $x\sin x+\cos x+C$.
+2. $x\ln(2x)-x+C$.
+3. $-x^2\cos x+2x\sin x+2\cos x+C$.
+
+## Całkowanie funkcji wymiernych
+
+1. Rozłóż na ułamki proste $\frac{1}{x(x+2)}$, a następnie znajdź całkę nieoznaczoną.
+2. Oblicz $\int \frac{x^2+3}{x+1}\,dx$. Zacznij od dzielenia wielomianów i podaj przedziały, na których obowiązuje wzór.
+3. Rozłóż $\frac{x^2+x+2}{x(1+x^2)}$ na ułamki proste. Oblicz całkę nieoznaczoną.
+
+**Odpowiedzi**
+
+1. $\frac12\ln|x|-\frac12\ln|x+2|+C$, osobno na każdym przedziale dziedziny.
+2. $\frac{x^2}{2}-x+4\ln|x+1|+C$ na każdym z przedziałów $(-\infty,-1)$ i $(-1,\infty)$.
+3. Rozkład to $\frac{2}{x}+\frac{1-x}{1+x^2}$. Całka wynosi $2\ln|x|+\arctan x-\frac12\ln(1+x^2)+C$ na każdym z przedziałów dziedziny.
+
+## Całka oznaczona Riemanna
+
+1. Dla $f(x)=x^2$ na $[0,2]$ oblicz sumy Riemanna z lewymi i prawymi końcami podprzedziałów podziału $0,1,2$.
+2. Oblicz $\int_0^2(1+x)\,dx$ jako granicę sum Riemanna. Użyj $n$ równych podprzedziałów i ich prawych końców.
+3. Niech $f$ i $g$ będą całkowalne na $[0,4]$. Wiadomo, że $\int_0^4 f(x)\,dx=7$, $\int_0^1 f(x)\,dx=2$ i $\int_1^4 g(x)\,dx=3$. Oblicz $\int_4^1(2f(x)-g(x))\,dx$.
+
+**Odpowiedzi**
+
+1. Suma z lewymi końcami wynosi $1$, a z prawymi $5$.
+2. Suma z prawymi końcami wynosi $4+2/n$. Jej granica to $4$.
+3. $-7$. Addytywność daje $\int_1^4 f(x)\,dx=5$, więc całka z $2f-g$ od $1$ do $4$ wynosi $7$.
+
+## Podstawowe twierdzenie rachunku całkowego
+
+1. Wyznacz pochodną $G(x)=\int_1^{x^2}e^{-t^2}\,dt$ dla $1<x<2$.
+2. Oblicz $\int_0^1 2x\cos(x^2)\,dx$ i zapisz nowe granice całkowania.
+3. Oblicz $\int_0^\pi x\sin x\,dx$ przez części.
+
+**Odpowiedzi**
+
+1. $G'(x)=2xe^{-x^4}$, po zastosowaniu twierdzenia i reguły łańcuchowej.
+2. $\int_0^1\cos u\,du=\sin 1$. Po podstawieniu $u=x^2$ nowe granice również wynoszą $0$ i $1$.
+3. $\pi$, ponieważ $[-x\cos x]_0^\pi=\pi$ oraz $\int_0^\pi\cos x\,dx=0$.
+
+## Zastosowania całki oznaczonej
+
+1. Oblicz pole między prostą $y=2-x$ i osią $x$ na $[0,3]$.
+2. Wyznacz punkty przecięcia wykresów $y=x^2$ i $y=2-x$. Oblicz pole obszaru ograniczonego przez te wykresy.
+3. Oblicz objętość bryły powstałej przez obrót obszaru $0\le y\le x^2$ dla $0\le x\le1$ wokół osi $x$.
+
+**Odpowiedzi**
+
+1. $\frac52$. Podziel całkę z $|2-x|$ w punkcie $x=2$.
+2. Punkty przecięcia to $(-2,4)$ i $(1,1)$. Pole wynosi $\int_{-2}^1(2-x-x^2)\,dx=\frac92$.
+3. $\pi\int_0^1 x^4\,dx=\frac{\pi}{5}$.
+
+## Całki niewłaściwe
+
+1. Rozstrzygnij zbieżność $\int_1^\infty \frac{dx}{x^3}$ i oblicz jej wartość, jeśli jest zbieżna.
+2. Zbadaj zbieżność $\int_0^1 \frac{dx}{1-x}$. Zapisz granicę całek kończących się w $1-\varepsilon$.
+3. Oblicz $\int_{-\infty}^{\infty}\frac{dx}{1+x^2}$, badając osobno granice po obu stronach zera.
+
+**Odpowiedzi**
+
+1. Całka jest zbieżna i wynosi $\frac12$. Całka od $1$ do $R$ wynosi $\frac12-\frac{1}{2R^2}$.
+2. Całka jest rozbieżna, ponieważ $\int_0^{1-\varepsilon}\frac{dx}{1-x}=-\ln\varepsilon\to+\infty$.
+3. Całka jest zbieżna i wynosi $\pi$. Każda z dwóch całek ma wartość $\pi/2$, wyznaczoną ze wzoru z funkcją $\arctan$.

@@ -1,0 +1,80 @@
+# Całkowanie funkcji wymiernych {.unnumbered}
+
+::: {.integral-definition}
+**Definicja. Funkcja wymierna**
+
+Funkcja wymierna ma postać $P(x)/Q(x)$, gdzie $P$ i $Q$ są wielomianami, a $Q$ nie jest wielomianem zerowym. Wyrażenie ma sens dla tych $x$, dla których $Q(x)\ne0$.
+
+**Przykład.** Funkcja $1/(x^2-1)$ jest określona dla $x\ne -1,1$.
+:::
+
+## Rozkład na ułamki proste
+
+Jeżeli stopień licznika jest co najmniej równy stopniowi mianownika, zacznij od dzielenia wielomianów. Pozostały ułamek ma licznik niższego stopnia od mianownika.
+
+::: {.integral-theorem}
+**Twierdzenie. Rozkład na ułamki proste**
+
+Ułamek wymierny o liczniku stopnia niższego niż mianownik można rozłożyć na sumę ułamków prostych. Dla czynnika $(x-a)^m$ w mianowniku występują składniki $A_k/(x-a)^k$, gdzie $k=1,\ldots,m$. Dla nierozkładalnego nad $\mathbb R$ czynnika kwadratowego $q(x)^m$ występują składniki $(B_kx+D_k)/q(x)^k$ dla tych samych potęg.
+:::
+
+**Przykład.** Rozkładamy $x^2-1=(x-1)(x+1)$ i szukamy współczynników $A,B$ spełniających
+
+$$
+\frac{1}{x^2-1}=\frac{A}{x-1}+\frac{B}{x+1}.
+$$
+
+Po pomnożeniu przez mianownik otrzymujemy tożsamość wielomianową $1=A(x+1)+B(x-1)$. Dla $x=1$ wynika z niej $A=1/2$, a dla $x=-1$ otrzymujemy $B=-1/2$. Zatem
+
+$$
+\int\frac{dx}{x^2-1}=\frac12\ln|x-1|-\frac12\ln|x+1|+C.
+$$
+
+Stałą wybieramy osobno na każdym z trzech przedziałów dziedziny.
+
+## Przykład z mianownikiem kwadratowym
+
+Jeśli licznik jest wielokrotnością pochodnej mianownika, użyj podstawienia. Przy stałym liczniku i mianowniku postaci $1+x^2$ skorzystaj z pochodnej funkcji $\arctan$. Na przykład
+
+$$
+\int\frac{x+2}{1+x^2}\,dx=\frac12\ln(1+x^2)+2\arctan x+C.
+$$
+
+## Ćwiczenia interaktywne
+
+W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk **Sprawdź** daje podpowiedź lub wyjaśnienie.
+
+~~~{=html}
+<div data-choice-quiz>
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Sprowadź wybraną sumę do wspólnego mianownika x(x + 2)."
+            data-explanation="Dwie połówki dają w liczniku (x + 2)/2 + x/2 = x + 1.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Wybierz poprawny rozkład \(\frac{x+1}{x(x+2)}\) na ułamki proste.</legend>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-wymierne-jedna"> \(\frac{1}{2x}-\frac{1}{2(x+2)}\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-wymierne-jedna" data-correct> \(\frac{1}{2x}+\frac{1}{2(x+2)}\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-wymierne-jedna"> \(\frac{1}{x}+\frac{1}{x+2}\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Uwzględnij obie potęgi czynnika liniowego i licznik stopnia niższego od czynnika kwadratowego."
+            data-explanation="Czynnik liniowy daje mianowniki x − 1 i (x − 1)². Nad x² + 1 zapisujemy licznik liniowy.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Które składniki przewiduje ogólna postać rozkładu ułamka właściwego z mianownikiem \((x-1)^2(x^2+1)\)? Zaznacz wszystkie pasujące.</legend>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka" data-correct> \(\frac{A}{x-1}\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka"> \(\frac{Bx+C}{(x^2+1)^2}\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka" data-correct> \(\frac{D}{(x-1)^2}\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka" data-correct> \(\frac{Ex+F}{x^2+1}\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+</div>
+~~~
+
+{{< include _sprawdzanie-quizu.qmd >}}
+
+## Zadania do wykonania
+
+1. Rozłóż $\frac{1}{(x-1)(x+3)}$ na ułamki proste i oblicz całkę nieoznaczoną. Podaj przedziały, na których obowiązuje wzór.
+2. Podziel licznik przez mianownik w wyrażeniu $\frac{x^2+1}{x-2}$, a następnie oblicz jego całkę nieoznaczoną.
+3. Rozłóż $\frac{1}{x(x+1)^2}$ na ułamki proste, uwzględniając składniki z mianownikami $x+1$ i $(x+1)^2$. Oblicz całkę nieoznaczoną.

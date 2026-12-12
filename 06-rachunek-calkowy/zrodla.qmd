@@ -1,0 +1,17 @@
+# Źródła i materiały uzupełniające {.unnumbered}
+
+## Podręczniki i zbiory zadań
+
+- G. M. Fichtenholz, *Rachunek różniczkowy i całkowy*, t. 2, Wydawnictwo Naukowe PWN. Szczegółowy wykład o całkach nieoznaczonych, oznaczonych i niewłaściwych oraz zastosowaniach całki. [Spis treści w Bibliotece Politechniki Krakowskiej](https://www.biblos.pk.edu.pl/ST/2018/02/100000314722/100000314722_Fichtenholz_RachunekRozniczkowy.pdf)
+- Włodzimierz Krysicki, Lech Włodarski, *Analiza matematyczna w zadaniach*, cz. 1, Wydawnictwo Naukowe PWN. Zbiór zadań obejmujący całki funkcji jednej zmiennej. [Opis wydawcy](https://ksiegarnia.pwn.pl/Analiza-matematyczna-w-zadaniach-1,68708274,p.html)
+- Marian Gewert, Zbigniew Skoczylas, *Analiza matematyczna 1. Definicje, twierdzenia, wzory*, Oficyna Wydawnicza GiS. Podręcznik do powtórki teorii i wzorów rachunku całkowego. [Opis wydawcy](https://gis.wroc.pl/descriptions/am1d.htm)
+- Marian Gewert, Zbigniew Skoczylas, *Analiza matematyczna 1. Przykłady i zadania*, Oficyna Wydawnicza GiS. Rozwiązane przykłady i zadania do samodzielnej pracy. [Opis wydawcy](https://www.gis.wroc.pl/descriptions/am1p.htm)
+
+## Podręczniki OpenStax
+
+- *Calculus, Volume 1*. [Funkcje pierwotne (§4.10)](https://openstax.org/books/calculus-volume-1/pages/4-10-antiderivatives), [podstawowe twierdzenie (§5.3)](https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus), [pola (§6.1)](https://openstax.org/books/calculus-volume-1/pages/6-1-areas-between-curves) i [objętości (§6.2)](https://openstax.org/books/calculus-volume-1/pages/6-2-determining-volumes-by-slicing).
+- *Calculus, Volume 2*. [Całka oznaczona (§1.2)](https://openstax.org/books/calculus-volume-2/pages/1-2-the-definite-integral), [podstawienie (§1.5)](https://openstax.org/books/calculus-volume-2/pages/1-5-substitution), [całkowanie przez części (§3.1)](https://openstax.org/books/calculus-volume-2/pages/3-1-integration-by-parts), [ułamki proste (§3.4)](https://openstax.org/books/calculus-volume-2/pages/3-4-partial-fractions) i [całki niewłaściwe (§3.7)](https://openstax.org/books/calculus-volume-2/pages/3-7-improper-integrals).
+
+Przykłady i zadania w module opracowano na potrzeby kursu.
+
+[Wróć do planu modułu 06](index.qmd) · [Strona główna książki](../index.qmd)

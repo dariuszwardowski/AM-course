@@ -1,0 +1,168 @@
+# Funkcja pierwotna i całka nieoznaczona {.unnumbered}
+
+## Od pochodnej do funkcji pierwotnej
+
+::: {.integral-definition}
+**Definicja. Funkcja pierwotna**
+
+Funkcja $F$ jest funkcją pierwotną funkcji $f$ na przedziale otwartym $I$, gdy $F'(x)=f(x)$ dla każdego $x\in I$.
+
+**Przykład.** Funkcja $F(x)=x^3$ jest funkcją pierwotną $f(x)=3x^2$ na $\mathbb R$, ponieważ $(x^3)'=3x^2$.
+:::
+
+::: {.integral-theorem}
+**Twierdzenie. Istnienie i postać funkcji pierwotnych**
+
+Każda funkcja ciągła na przedziale otwartym ma na nim funkcję pierwotną. Jeżeli $F$ jest jedną funkcją pierwotną $f$ na tym przedziale, to każda inna ma postać $F+C$ dla pewnego $C\in\mathbb R$.
+:::
+
+::: {.integral-definition}
+**Definicja. Całka nieoznaczona**
+
+Całka nieoznaczona $\int f(x)\,dx$ na przedziale $I$ to rodzina wszystkich funkcji pierwotnych $f$ na $I$. Jeśli znamy jedną z nich, zapisujemy tę rodzinę jako $F(x)+C$, gdzie $C\in\mathbb R$.
+
+**Przykład.** $\int 3x^2\,dx=x^3+C$. Zarówno $x^3$, jak i $x^3-4$ należą do tej rodziny.
+:::
+
+Stała $C$ jest dowolna na każdym przedziale, na którym całkujemy. Na przykład $\ln|x|$ ma pochodną $1/x$ dla $x\ne0$, a na przedziałach $(-\infty,0)$ i $(0,\infty)$ można wybrać stałe niezależnie.
+
+## Podstawowe wzory
+
+| Funkcja $f(x)$ | Jedna funkcja pierwotna $F(x)$ | Przedział lub warunek |
+|---|---|---|
+| $x^\alpha$ | $\dfrac{x^{\alpha+1}}{\alpha+1}$ | $x>0$, $\alpha\ne-1$. Dla $\alpha$ całkowitego nieujemnego wzór obowiązuje na $\mathbb R$. |
+| $1/x$ | $\ln\lvert x\rvert$ | Dowolny przedział poza zerem |
+| $e^x$ | $e^x$ | $\mathbb R$ |
+| $\sin x$ | $-\cos x$ | $\mathbb R$ |
+| $\cos x$ | $\sin x$ | $\mathbb R$ |
+| $1/(1+x^2)$ | $\arctan x$ | $\mathbb R$ |
+
+::: {.integral-theorem}
+**Twierdzenie. Liniowość całkowania**
+
+Jeśli $F'=f$ i $G'=g$ na tym samym przedziale, to $\int (\alpha f(x)+\beta g(x))\,dx=\alpha F(x)+\beta G(x)+C$ dla dowolnych stałych $\alpha,\beta\in\mathbb R$.
+:::
+
+**Przykład.** Całkujemy każdy składnik osobno.
+
+$$
+\int (6x^2-2+\cos x)\,dx=2x^3-2x+\sin x+C.
+$$
+
+Aby sprawdzić wynik, oblicz pochodną prawej strony. Powinna być równa funkcji podcałkowej.
+
+## Ćwiczenia interaktywne
+
+Spróbuj odpowiedzieć w pamięci. W pytaniach 7 i 9 zaznacz wszystkie poprawne odpowiedzi. W pozostałych wybierz po jednej. Każdą odpowiedź możesz sprawdzić przyciskiem **Sprawdź**.
+
+~~~{=html}
+<div id="quiz-calka-nieoznaczona" data-choice-quiz>
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Oblicz pochodną wybranej funkcji. Powinna wyjść funkcja 4x³."
+            data-explanation="Pochodna x⁴ wynosi 4x³, a pochodna stałej −2 jest zerem.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">1. Która funkcja jest funkcją pierwotną \(f(x)=4x^3\) na \(\mathbb R\)?</legend>
+    <label class="d-block mb-2"><input type="radio" name="pierwotna" value="a"> \(4x^4\)</label>
+    <label class="d-block mb-2"><input type="radio" name="pierwotna" value="b" data-correct> \(x^4-2\)</label>
+    <label class="d-block mb-2"><input type="radio" name="pierwotna" value="c"> \(x^3+4\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Sprawdź, który zapis obejmuje wszystkie funkcje o pochodnej cos x."
+            data-explanation="Pochodna sin x to cos x. Dowolna stała C opisuje całą rodzinę funkcji pierwotnych.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">2. Który zapis opisuje całą rodzinę funkcji \(\int \cos x\,dx\) na \(\mathbb R\)?</legend>
+    <label class="d-block mb-2"><input type="radio" name="rodzina" value="a"> \(\sin x\)</label>
+    <label class="d-block mb-2"><input type="radio" name="rodzina" value="b"> \(-\sin x+C,\quad C\in\mathbb R\)</label>
+    <label class="d-block mb-2"><input type="radio" name="rodzina" value="c" data-correct> \(\sin x+C,\quad C\in\mathbb R\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Sprawdź, dla którego logarytmu argument jest dodatni na całym podanym przedziale."
+            data-explanation="Dla ujemnych x zachodzi |x| = −x, więc można użyć ln(−x). Jego pochodna wynosi 1/x.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">3. Która funkcja jest funkcją pierwotną \(1/x\) na \((-\infty,0)\)?</legend>
+    <label class="d-block mb-2"><input type="radio" name="logarytm" value="a" data-correct> \(\ln|x|\)</label>
+    <label class="d-block mb-2"><input type="radio" name="logarytm" value="b"> \(\ln x\)</label>
+    <label class="d-block mb-2"><input type="radio" name="logarytm" value="c"> \(-\ln|x|\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Pomyśl, jaką pochodną musi dawać drugi składnik."
+            data-explanation="Pochodne składników x² i −3x wynoszą odpowiednio 2x i −3.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">4. Ile wynosi \(\int (2x-3)\,dx\)?</legend>
+    <label class="d-block mb-2"><input type="radio" name="liniowosc" value="a"> \(x^2-3+C\)</label>
+    <label class="d-block mb-2"><input type="radio" name="liniowosc" value="b" data-correct> \(x^2-3x+C\)</label>
+    <label class="d-block mb-2"><input type="radio" name="liniowosc" value="c"> \(2x^2-3x+C\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Najpierw wybierz funkcję o odpowiedniej pochodnej, a potem podstaw do niej x = 0."
+            data-explanation="Funkcja pierwotna ma postać eˣ + 2x² + C. Dla x = 0 otrzymujemy 1 + C = 2, więc C = 1.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">5. Dla której funkcji \(F\) zachodzi \(F'(x)=e^x+4x\) i \(F(0)=2\)?</legend>
+    <label class="d-block mb-2"><input type="radio" name="warunek" value="a"> \(e^x+2x^2+2\)</label>
+    <label class="d-block mb-2"><input type="radio" name="warunek" value="b"> \(e^x+4x+1\)</label>
+    <label class="d-block mb-2"><input type="radio" name="warunek" value="c" data-correct> \(e^x+2x^2+1\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Sprawdź, do ilu przedziałów należy dziedzina i gdzie można niezależnie dodać stałą."
+            data-explanation="Stałą dobieramy osobno na każdym z dwóch przedziałów dziedziny. Może być taka sama albo różna.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">6. Jak można dobrać stałe w funkcji pierwotnej \(1/x\) na \(\mathbb R\setminus\{0\}\)?</legend>
+    <label class="d-block mb-2"><input type="radio" name="przedzialy" value="a" data-correct> Niezależnie po obu stronach zera.</label>
+    <label class="d-block mb-2"><input type="radio" name="przedzialy" value="b"> Po obu stronach zera musi być ta sama stała.</label>
+    <label class="d-block mb-2"><input type="radio" name="przedzialy" value="c"> Po obu stronach zera stałe muszą się różnić.</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Porównaj pochodną każdej z czterech funkcji z 2x + cos x. Zaznacz wszystkie pasujące funkcje."
+            data-explanation="Zarówno x² + sin x, jak i x² + sin x − 4 mają pochodną 2x + cos x. Stała −4 znika przy różniczkowaniu.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">7. Zaznacz wszystkie funkcje pierwotne \(f(x)=2x+\cos x\) na \(\mathbb R\).</legend>
+    <label class="d-block mb-2"><input type="checkbox" name="wiele-pierwotnych" value="a" data-correct> \(x^2+\sin x\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="wiele-pierwotnych" value="b"> \(x^2-\sin x\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="wiele-pierwotnych" value="c"> \(2x+\sin x\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="wiele-pierwotnych" value="d" data-correct> \(x^2+\sin x-4\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Skorzystaj z liniowości i przypomnij sobie pochodną funkcji arctan."
+            data-explanation="Pochodna arctan x wynosi 1/(1+x²), a pochodna x² to 2x.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">8. Wybierz całkę \(\int\left(\frac{1}{1+x^2}+2x\right)\,dx\).</legend>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-pierwotna-jedna"> \(\arctan x+2x^2+C\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-pierwotna-jedna" data-correct> \(\arctan x+x^2+C\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-pierwotna-jedna"> \(\ln(1+x^2)+x^2+C\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Oblicz pochodną każdej funkcji. Składnik stały znika przy różniczkowaniu."
+            data-explanation="Zarówno −cos x, jak i 2 − cos x mają pochodną sin x.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">9. Zaznacz wszystkie funkcje pierwotne \(\sin x\) na \(\mathbb R\).</legend>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-pierwotna-kilka" data-correct> \(-\cos x\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-pierwotna-kilka"> \(\cos x+2\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-pierwotna-kilka"> \(\sin x-2\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-pierwotna-kilka" data-correct> \(2-\cos x\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+</div>
+~~~
+
+{{< include _sprawdzanie-quizu.qmd >}}
+
+## Zadania do wykonania
+
+1. Sprawdź, czy $F(x)=2x^3-\sin x$ jest funkcją pierwotną $f(x)=6x^2-\cos x$ na $\mathbb R$.
+2. Oblicz $\int(3x^2+2e^x-5)\,dx$ i sprawdź wynik przez różniczkowanie.
+3. Wyznacz funkcję pierwotną $f(x)=1/x$ na $(0,\infty)$ spełniającą $F(1)=2$. Następnie wyznacz funkcję pierwotną tej samej funkcji na $(-\infty,0)$ spełniającą $F(-1)=0$.

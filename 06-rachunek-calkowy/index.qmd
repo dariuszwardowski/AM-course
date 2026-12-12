@@ -1,0 +1,17 @@
+# Rachunek całkowy {.unnumbered}
+
+W module 06 wykorzystasz pochodne do znajdowania funkcji pierwotnych. Następnie nauczysz się obliczać całki oznaczone i stosować je do wyznaczania pól oraz objętości. Do pracy przydadzą się wzory na pochodne, granice i rozkład wielomianu na czynniki.
+
+## Plan modułu
+
+1. [Funkcja pierwotna i całka nieoznaczona](calka-nieoznaczona.qmd)
+2. [Całkowanie przez podstawienie](podstawienie.qmd)
+3. [Całkowanie przez części](calkowanie-przez-czesci.qmd)
+4. [Całkowanie funkcji wymiernych](funkcje-wymierne.qmd)
+5. [Całka oznaczona Riemanna](calka-oznaczona.qmd)
+6. [Podstawowe twierdzenie rachunku całkowego](twierdzenie-podstawowe.qmd)
+7. [Zastosowania całki oznaczonej](zastosowania.qmd)
+8. [Całki niewłaściwe](calki-niewlasciwe.qmd)
+9. [Zadania powtórkowe](zadania.qmd)
+
+[Źródła i materiały uzupełniające](zrodla.qmd)

@@ -1,0 +1,34 @@
+project:
+  type: book
+  render: 
+   - "*.qmd"
+   - "!vault-obsidian/**"
+
+book:
+  title: "Analiza matematyczna"
+  author: "dr hab. Dariusz Wardowski"
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - part: "6 Rachunek całkowy"
+      chapters:
+        - 06-rachunek-calkowy/index.qmd
+        - 06-rachunek-calkowy/calka-nieoznaczona.qmd
+        - 06-rachunek-calkowy/podstawienie.qmd
+        - 06-rachunek-calkowy/calkowanie-przez-czesci.qmd
+        - 06-rachunek-calkowy/funkcje-wymierne.qmd
+        - 06-rachunek-calkowy/calka-oznaczona.qmd
+        - 06-rachunek-calkowy/twierdzenie-podstawowe.qmd
+        - 06-rachunek-calkowy/zastosowania.qmd
+        - 06-rachunek-calkowy/calki-niewlasciwe.qmd
+        - 06-rachunek-calkowy/zadania.qmd
+        - 06-rachunek-calkowy/zrodla.qmd
+
+lang: pl
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: true
+    css: styles.css

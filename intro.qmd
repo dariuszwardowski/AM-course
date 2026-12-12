@@ -1,0 +1,12 @@
+# Wprowadzenie {.unnumbered}
+
+Kurs analizy matematycznej wprowadza w badanie ciągów, szeregów i funkcji jednej zmiennej rzeczywistej. Zaczynamy od własności liczb rzeczywistych, a następnie poznajemy pojęcie granicy. Granica pozwala opisać zbieżność ciągów i szeregów, badać ciągłość funkcji oraz zdefiniować pochodną i całkę oznaczoną.
+
+## Zakres kursu
+
+1. **Liczby rzeczywiste.** Omawiamy własności liczb rzeczywistych, ograniczoność zbiorów oraz kres dolny i górny.
+2. **Ciągi liczbowe.** Obliczamy granice i badamy, jak monotoniczność oraz ograniczoność pomagają rozstrzygać o zbieżności ciągu.
+3. **Szeregi liczbowe.** Badamy granice sum częściowych i stosujemy kryteria zbieżności szeregów.
+4. **Granice i ciągłość.** Wyznaczamy granice funkcji i poznajemy własności funkcji ciągłych.
+5. **Rachunek różniczkowy.** Obliczamy pochodne i wykorzystujemy je do badania monotoniczności oraz wyznaczania ekstremów funkcji.
+6. [**Rachunek całkowy.**](06-rachunek-calkowy/index.qmd) Wyznaczamy funkcje pierwotne, obliczamy całki oznaczone i niewłaściwe oraz wykorzystujemy całki do obliczania pól i objętości.

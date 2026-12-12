@@ -1,0 +1,90 @@
+---
+toc: false
+---
+
+# Strona główna {.unnumbered}
+
+```{=html}
+<div class="course-hero">
+    <h1>Analiza matematyczna</h1>
+    <p>Interaktywny podręcznik akademicki</p>
+
+    <div class="course-symbols">
+        ℝ &nbsp; ∑ &nbsp; ∞ &nbsp; ∫ &nbsp; lim
+    </div>
+
+    <div class="course-author">
+        dr hab. Dariusz Wardowski, prof. uczelni
+    </div>
+</div>
+
+<div class="course-stats">
+    <div class="stat">
+        <strong>6</strong>
+        Modułów tematycznych
+    </div>
+    <div class="stat">
+        <strong>I</strong>
+        Semestr
+    </div>
+    <div class="stat">
+        <strong>HTML</strong>
+        Materiały online
+    </div>
+</div>
+```
+
+## Moduły tematyczne {.unnumbered}
+
+```{=html}
+<div class="course-grid">
+
+    <a class="course-card" href="intro.html">
+        <div class="module-number">MODUŁ 01</div>
+        <div class="module-symbol">ℝ</div>
+        <h3>Liczby rzeczywiste</h3>
+        <p>Aksjomaty, kresy i własności liczb rzeczywistych.</p>
+    </a>
+
+    <div class="course-card">
+        <div class="module-number">MODUŁ 02</div>
+        <div class="module-symbol">aₙ</div>
+        <h3>Ciągi liczbowe</h3>
+        <p>Granice, zbieżność i monotoniczność ciągów.</p>
+    </div>
+
+    <div class="course-card">
+        <div class="module-number">MODUŁ 03</div>
+        <div class="module-symbol">∑</div>
+        <h3>Szeregi liczbowe</h3>
+        <p>Zbieżność i kryteria zbieżności szeregów.</p>
+    </div>
+
+    <div class="course-card">
+        <div class="module-number">MODUŁ 04</div>
+        <div class="module-symbol">lim</div>
+        <h3>Granice i ciągłość</h3>
+        <p>Granice funkcji i własności funkcji ciągłych.</p>
+    </div>
+
+    <div class="course-card">
+        <div class="module-number">MODUŁ 05</div>
+        <div class="module-symbol">f′</div>
+        <h3>Rachunek różniczkowy</h3>
+        <p>Pochodne, ekstrema i badanie funkcji.</p>
+    </div>
+
+    <a class="course-card" href="06-rachunek-calkowy/index.html">
+        <div class="module-number">MODUŁ 06</div>
+        <div class="module-symbol">∫</div>
+        <h3>Rachunek całkowy</h3>
+        <p>Całki oznaczone, nieoznaczone i zastosowania.</p>
+    </a>
+
+</div>
+```
+
+::: {.callout-note title="Informacje dla studentów"}
+Materiały dydaktyczne będą systematycznie uzupełniane
+w trakcie semestru.
+:::

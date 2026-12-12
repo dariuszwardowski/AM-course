@@ -1,0 +1,87 @@
+# Podstawowe twierdzenie rachunku całkowego {.unnumbered}
+
+::: {.integral-theorem}
+**Twierdzenie. Pochodna całki ze zmienną granicą**
+
+Jeśli $f$ jest ciągła na $[a,b]$, to funkcja $A(x)=\int_a^x f(t)\,dt$ jest ciągła na $[a,b]$ i spełnia $A'(x)=f(x)$ dla $x\in(a,b)$.
+:::
+
+**Przykład.** Pochodna funkcji $A(x)=\int_0^x \cos(t^2)\,dt$ dla $0<x<1$ wynosi $\cos(x^2)$.
+
+::: {.integral-theorem}
+**Twierdzenie. Wzór Newtona–Leibniza**
+
+Jeśli $f$ jest ciągła na $[a,b]$, a $F$ jest ciągła na $[a,b]$ i spełnia $F'=f$ na $(a,b)$, to
+
+$$
+\int_a^b f(x)\,dx=F(b)-F(a)=\bigl[F(x)\bigr]_a^b.
+$$
+:::
+
+**Przykład.** $\int_1^3 2x\,dx=[x^2]_1^3=9-1=8$. Wybieramy jedną funkcję pierwotną. Dodanie do niej stałej nie zmienia różnicy wartości na końcach przedziału.
+
+## Podstawienie i całkowanie przez części z granicami
+
+::: {.integral-theorem}
+**Twierdzenie. Podstawienie w całce oznaczonej**
+
+Jeśli $g$ ma ciągłą pochodną na $[a,b]$, a $f$ jest ciągła na przedziale zawierającym wartości $g$ na $[a,b]$, to
+
+$$
+\int_a^b f(g(x))g'(x)\,dx=\int_{g(a)}^{g(b)} f(u)\,du.
+$$
+:::
+
+**Przykład.** W całce $\int_0^1 2xe^{x^2+1}\,dx$ bierzemy $u=x^2+1$. Końcom $x=0$ i $x=1$ odpowiadają $u=1$ i $u=2$, zatem wynik to $\int_1^2 e^u\,du=e^2-e$.
+
+::: {.integral-theorem}
+**Twierdzenie. Całkowanie przez części w całce oznaczonej**
+
+Jeśli $u,v$ mają ciągłe pochodne na $[a,b]$, to
+
+$$
+\int_a^b u(x)v'(x)\,dx
+=\bigl[u(x)v(x)\bigr]_a^b-\int_a^b u'(x)v(x)\,dx.
+$$
+:::
+
+**Przykład.** Dla $u=x$ i $v=e^x$ mamy $\int_0^1 xe^x\,dx=[xe^x]_0^1-\int_0^1 e^x\,dx=e-(e-1)=1$.
+
+## Ćwiczenia interaktywne
+
+W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk **Sprawdź** daje podpowiedź lub wyjaśnienie.
+
+~~~{=html}
+<div data-choice-quiz>
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Użyj funkcji pierwotnej x³ i odejmij jej wartości na końcach przedziału."
+            data-explanation="Wzór Newtona–Leibniza daje 2³ − 1³ = 7.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Oblicz w pamięci \(\int_1^2 3x^2\,dx\).</legend>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-twierdzenie-jedna" data-correct> \(7\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-twierdzenie-jedna"> \(8\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-twierdzenie-jedna"> \(9\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Zamień kolejność granic i użyj twierdzenia o pochodnej całki ze zmienną górną granicą."
+            data-explanation="Po zamianie granic pojawia się minus. Zatem A′(x) = −(1 + x²), a A(1) = 0.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Dla \(A(x)=\int_x^1 (1+t^2)\,dt\) zaznacz wszystkie poprawne stwierdzenia.</legend>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-twierdzenie-kilka"> \(A'(x)=1+x^2\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-twierdzenie-kilka" data-correct> \(A'(x)=-(1+x^2)\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-twierdzenie-kilka"> \(A(1)=1\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-twierdzenie-kilka" data-correct> \(A(1)=0\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+</div>
+~~~
+
+{{< include _sprawdzanie-quizu.qmd >}}
+
+## Zadania do wykonania
+
+1. Wyznacz pochodną funkcji $A(x)=\int_0^x (1+t^4)\,dt$ dla $0<x<2$.
+2. Oblicz $\int_1^2(3x^2-2)\,dx$ ze wzoru Newtona–Leibniza. Następnie oblicz $\int_0^1\frac{2x}{1+x^2}\,dx$ przez podstawienie i zapisz nowe granice.
+3. Oblicz $\int_0^1 xe^{2x}\,dx$ przez części. Zapisz osobno wyrażenie obliczane na końcach przedziału i pozostałą całkę.

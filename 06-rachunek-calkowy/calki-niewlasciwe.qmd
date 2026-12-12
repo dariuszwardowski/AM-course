@@ -1,0 +1,74 @@
+# Całki niewłaściwe {.unnumbered}
+
+Całka niewłaściwa pojawia się na przykład wtedy, gdy przedział jest nieskończony lub funkcja rośnie bez ograniczenia przy jednym z końców. W obu sytuacjach najpierw obliczamy całkę na zwykłym przedziale, a potem przechodzimy do granicy.
+
+::: {.integral-definition}
+**Definicja. Całka na przedziale nieograniczonym**
+
+Dla $f$ ciągłej na $[a,\infty)$ przyjmujemy
+
+$$
+\int_a^\infty f(x)\,dx=\lim_{R\to\infty}\int_a^R f(x)\,dx.
+$$
+
+Jeśli granica istnieje i jest skończona, całka jest zbieżna. W pozostałych przypadkach jest rozbieżna.
+
+**Przykład.** $\int_1^R x^{-2}\,dx=1-1/R$, zatem $\int_1^\infty x^{-2}\,dx=1$.
+:::
+
+Dla porównania $\int_1^R \frac{dx}{x}=\ln R\to+\infty$, więc $\int_1^\infty \frac{dx}{x}$ jest rozbieżna.
+
+::: {.integral-definition}
+**Definicja. Całka z osobliwością na końcu przedziału**
+
+Dla $f$ ciągłej na $(a,b]$ definiujemy całkę niewłaściwą przy lewym końcu przez
+
+$$
+\int_a^b f(x)\,dx=\lim_{\varepsilon\to0^+}\int_{a+\varepsilon}^b f(x)\,dx,
+$$
+
+gdy granica istnieje i jest skończona.
+
+**Przykład.** $\int_{\varepsilon}^1 x^{-1/2}\,dx=2-2\sqrt{\varepsilon}$, więc $\int_0^1 x^{-1/2}\,dx=2$.
+:::
+
+Przy osobliwości w środku przedziału rozbijamy całkę w punkcie osobliwym i badamy obie granice osobno. Na przykład $\int_{-1}^1 \frac{dx}{x}$ jest rozbieżna, ponieważ żadna z całek jednostronnych przy $0$ nie ma skończonej granicy. Tak samo na całej prostej badamy osobno lewy i prawy ogon.
+
+## Ćwiczenia interaktywne
+
+W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk **Sprawdź** daje podpowiedź lub wyjaśnienie.
+
+~~~{=html}
+<div data-choice-quiz>
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Najpierw całkuj od 2 do R, używając funkcji pierwotnej −1/x."
+            data-explanation="Całka od 2 do R wynosi 1/2 − 1/R. Gdy R rośnie bez ograniczenia, zostaje 1/2.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Ile wynosi \(\int_2^\infty \frac{dx}{x^2}\)?</legend>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-niewlasciwe-jedna"> \(0\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-niewlasciwe-jedna"> \(1\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-niewlasciwe-jedna" data-correct> \(\frac12\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Utnij przedział przy osobliwości lub przy skończonym R. Sprawdź, czy funkcja pierwotna daje skończoną granicę."
+            data-explanation="Zbieżne są pierwsza i trzecia całka. Mają wartości odpowiednio 3/2 i 2.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Zaznacz wszystkie całki zbieżne.</legend>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-niewlasciwe-kilka" data-correct> \(\int_0^1 x^{-1/3}\,dx\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-niewlasciwe-kilka"> \(\int_0^1 \frac{dx}{x}\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-niewlasciwe-kilka" data-correct> \(\int_1^\infty x^{-3/2}\,dx\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-niewlasciwe-kilka"> \(\int_1^\infty x^{-1/2}\,dx\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+</div>
+~~~
+
+{{< include _sprawdzanie-quizu.qmd >}}
+
+## Zadania do wykonania
+
+1. Zapisz $\int_0^\infty e^{-2x}\,dx$ jako granicę całek na przedziałach skończonych i oblicz tę granicę.
+2. Zbadaj zbieżność $\int_0^1 x^{-2/3}\,dx$ oraz $\int_0^1 x^{-2}\,dx$. Wyznacz wartość każdej całki zbieżnej.
+3. Rozbij $\int_{-1}^1 \frac{dx}{\sqrt{|x|}}$ w punkcie $x=0$. Oblicz obie granice jednostronne i wyznacz wartość całki, jeśli jest zbieżna.

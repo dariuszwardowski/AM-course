@@ -1,0 +1,76 @@
+# Całkowanie przez podstawienie {.unnumbered}
+
+Podstawienie przydaje się, gdy wewnątrz złożenia występuje funkcja, której pochodną widać w pozostałej części wyrażenia.
+
+::: {.integral-theorem}
+**Twierdzenie. Całkowanie przez podstawienie**
+
+Niech $F'=f$ na przedziale $J$ i niech $g$ będzie różniczkowalna na przedziale $I$, z wartościami w $J$. Wtedy na $I$
+
+$$
+\int f(g(x))g'(x)\,dx=F(g(x))+C.
+$$
+:::
+
+## Przykład z funkcją wykładniczą
+
+W całce $\int x e^{x^2}\,dx$ wykładnikiem jest $x^2$, a jego pochodna $2x$ różni się od czynnika $x$ tylko stałą. Dla $u=x^2$ mamy $du=2x\,dx$, więc
+
+$$
+\int x e^{x^2}\,dx
+=\frac12\int e^u\,du
+=\frac12e^{x^2}+C.
+$$
+
+Po całkowaniu wróć do zmiennej $x$ i sprawdź wynik przez różniczkowanie.
+
+## Przykład z mianownikiem
+
+W całce $\int \frac{3}{2x-5}\,dx$ podstawiamy $u=2x-5$. Ponieważ $du=2\,dx$, otrzymujemy
+
+$$
+\int \frac{3}{2x-5}\,dx
+=\frac32\int \frac{du}{u}
+=\frac32\ln|2x-5|+C.
+$$
+
+Wzór stosujemy na każdym z przedziałów wyznaczonych przez $x=5/2$. Wartość bezwzględna uwzględnia oba znaki wyrażenia $2x-5$.
+
+## Ćwiczenia interaktywne
+
+W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk **Sprawdź** daje podpowiedź lub wyjaśnienie.
+
+~~~{=html}
+<div data-choice-quiz>
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Dla u = 3x + 1 mamy du = 3 dx."
+            data-explanation="Podstawienie daje ⅓ razy całkę z cos u. Po powrocie do x otrzymujemy ⅓ sin(3x + 1) + C.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Wybierz wynik całkowania \(\int\cos(3x+1)\,dx\).</legend>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-podstawienie-jedna" data-correct> \(\frac13\sin(3x+1)+C\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-podstawienie-jedna"> \(3\sin(3x+1)+C\)</label>
+    <label class="d-block mb-2"><input type="radio" name="powtorka-podstawienie-jedna"> \(-\frac13\sin(3x+1)+C\)</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+
+  <fieldset class="border rounded p-3 mb-3"
+            data-hint="Najpierw oblicz pochodną x³, potem porównaj współczynniki 6 i 3."
+            data-explanation="Mamy du = 3x² dx, więc 6x² dx = 2 du i pozostaje całka z 2 cos u.">
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Zaznacz wszystkie poprawne kroki przy podstawieniu \(u=x^3\) w całce \(\int 6x^2\cos(x^3)\,dx\).</legend>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-podstawienie-kilka"> \(du=x^2\,dx\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-podstawienie-kilka" data-correct> \(du=3x^2\,dx\)</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-podstawienie-kilka" data-correct> Po podstawieniu otrzymujemy \(\int 2\cos u\,du\).</label>
+    <label class="d-block mb-2"><input type="checkbox" name="powtorka-podstawienie-kilka"> Po podstawieniu otrzymujemy \(\int 6\cos u\,du\).</label>
+    <button type="button" class="btn btn-sm btn-outline-primary" data-check>Sprawdź</button>
+    <p class="mb-0 mt-2" role="status"></p>
+  </fieldset>
+</div>
+~~~
+
+{{< include _sprawdzanie-quizu.qmd >}}
+
+## Zadania do wykonania
+
+1. Oblicz $\int 2x\cos(x^2+3)\,dx$, przyjmując $u=x^2+3$.
+2. Oblicz $\int(3x-2)^4\,dx$. Zapisz podstawienie i sprawdź wynik przez różniczkowanie.
+3. Oblicz $\int \frac{x}{x^2-4}\,dx$. Podaj przedziały, na których można niezależnie wybrać stałą całkowania.
