@@ -6,7 +6,7 @@ project:
 
 book:
   title: "Analiza matematyczna"
-  author: "dr hab. Dariusz Wardowski"
+  author: "dr hab. Dariusz Wardowski, prof. uczelni"
   chapters:
     - index.qmd
     - intro.qmd
