@@ -3,28 +3,42 @@
 ## Od pochodnej do funkcji pierwotnej
 
 ::: {.integral-definition}
+
 **Definicja. Funkcja pierwotna**
 
-Funkcja $F$ jest funkcją pierwotną funkcji $f$ na przedziale otwartym $I$, gdy $F'(x)=f(x)$ dla każdego $x\in I$.
-
-**Przykład.** Funkcja $F(x)=x^3$ jest funkcją pierwotną $f(x)=3x^2$ na $\mathbb R$, ponieważ $(x^3)'=3x^2$.
+Funkcję $F\colon I\to\mathbb{R}$ nazywamy *funkcją pierwotną* funkcji $f$ zdefiniowanej na przedziale otwartym $I$, jeżeli $$F'(x)=f(x)$$ dla każdego $x\in I$.
 :::
+
+**Przykład.**
+
+1. Funkcja $F(x)=x^4-2$ jest funkcją pierwotną $f(x)=4x^3$ na $\mathbb R$, ponieważ $(x^4-2)'=4x^3$.
+2. Funkcja $F(x)=x^3$ jest funkcją pierwotną $f(x)=3x^2$ na $\mathbb R$, ponieważ $(x^3)'=3x^2$.
+3. Funkcja $F(x)=-\cos x$ jest funkcją pierwotną $f(x)=\sin x$ na $\mathbb R$, ponieważ $(-\cos x)'=\sin x$.
+4. Funkcja $F(x)=x^3+2x+1$ jest funkcją pierwotną $f(x)=3x^2+2$ na $\mathbb R$, ponieważ $(x^3+2x+1)'=3x^2+2$.
 
 ::: {.integral-theorem}
 **Twierdzenie. Istnienie i postać funkcji pierwotnych**
 
-Każda funkcja ciągła na przedziale otwartym ma na nim funkcję pierwotną. Jeżeli $F$ jest jedną funkcją pierwotną $f$ na tym przedziale, to każda inna ma postać $F+C$ dla pewnego $C\in\mathbb R$.
+Każda funkcja ciągła $f\colon I\to\mathbb{R}$ zdefiniowanana na przedziale otwartym $I$ posiada funkcję pierwotną. Jeżeli $F$ jest funkcją pierwotną funkcji $f$ na $I$, to każda inna funkcja pierwotna ma postać $F+C$ dla pewnego $C\in\mathbb R$.
 :::
+
+**Przykład.** Każda z poniższych funkcji jest funkcją pierwotną funkcji $f(x)=4x^3$ na $\mathbb R$:
+
+1. $F_1(x)=x^4-2$,
+2. $F_2(x)=x^4+5$,
+3. $F_3(x)=x^4$.
 
 ::: {.integral-definition}
 **Definicja. Całka nieoznaczona**
 
-Całka nieoznaczona $\int f(x)\,dx$ na przedziale $I$ to rodzina wszystkich funkcji pierwotnych $f$ na $I$. Jeśli znamy jedną z nich, zapisujemy tę rodzinę jako $F(x)+C$, gdzie $C\in\mathbb R$.
-
-**Przykład.** $\int 3x^2\,dx=x^3+C$. Zarówno $x^3$, jak i $x^3-4$ należą do tej rodziny.
+*Całkę nieoznaczoną* funkcji $f$ określonej na przedziale $I$ oznaczamy symbolem $\int f(x)\,dx$ i nazywamy rodzinę wszystkich funkcji pierwotnych $f$ na $I$.
 :::
 
-Stała $C$ jest dowolna na każdym przedziale, na którym całkujemy. Na przykład $\ln|x|$ ma pochodną $1/x$ dla $x\ne0$, a na przedziałach $(-\infty,0)$ i $(0,\infty)$ można wybrać stałe niezależnie.
+**Przykład.**
+
+1. $\int 3x^2\,dx=x^3+C$; 
+2. $\int \sin x\,dx=-\cos x+C$; 
+3. $\int e^x\,dx=e^x+C$.
 
 ## Podstawowe wzory
 
@@ -40,20 +54,17 @@ Stała $C$ jest dowolna na każdym przedziale, na którym całkujemy. Na przykł
 ::: {.integral-theorem}
 **Twierdzenie. Liniowość całkowania**
 
-Jeśli $F'=f$ i $G'=g$ na tym samym przedziale, to $\int (\alpha f(x)+\beta g(x))\,dx=\alpha F(x)+\beta G(x)+C$ dla dowolnych stałych $\alpha,\beta\in\mathbb R$.
+Jeśli $F$ i $G$ są funkcjami pierwotnymi odpowiednio funkcji $f$ i $g$ zdefiniowanymi na tym samym przedziale, to $\int (\alpha f(x)+\beta g(x))\,dx=\alpha F(x)+\beta G(x)+C$ dla dowolnych stałych $\alpha,\beta\in\mathbb R$.
 :::
 
-**Przykład.** Całkujemy każdy składnik osobno.
+**Przykład.** 
 
 $$
 \int (6x^2-2+\cos x)\,dx=2x^3-2x+\sin x+C.
 $$
 
-Aby sprawdzić wynik, oblicz pochodną prawej strony. Powinna być równa funkcji podcałkowej.
 
 ## Ćwiczenia interaktywne
-
-Spróbuj odpowiedzieć w pamięci. W pytaniach 7 i 9 zaznacz wszystkie poprawne odpowiedzi. W pozostałych wybierz po jednej. Każdą odpowiedź możesz sprawdzić przyciskiem **Sprawdź**.
 
 ~~~{=html}
 <div id="quiz-calka-nieoznaczona" data-choice-quiz>
