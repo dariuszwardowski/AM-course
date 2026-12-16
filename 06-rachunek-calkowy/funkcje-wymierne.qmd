@@ -3,19 +3,48 @@
 ::: {.integral-definition}
 **Definicja. Funkcja wymierna**
 
-Funkcja wymierna ma postać $P(x)/Q(x)$, gdzie $P$ i $Q$ są wielomianami, a $Q$ nie jest wielomianem zerowym. Wyrażenie ma sens dla tych $x$, dla których $Q(x)\ne0$.
+*Funkcją wymierną* nazywamy funkcję postaci $P(x)/Q(x)$, gdzie $P$ i $Q$ są wielomianami, $Q$ nie jest wielomianem zerowym. Wyrażenie ma sens dla tych $x$, dla których $Q(x)\ne0$.
 
-**Przykład.** Funkcja $1/(x^2-1)$ jest określona dla $x\ne -1,1$.
+**Przykład.** Funkcja $f(x)=1/(x^2-1)$ jest funkcją wymierną określoną dla $x\in \mathbb{R} \setminus \{-1,1\}$.
 :::
-
-## Rozkład na ułamki proste
-
-Jeżeli stopień licznika jest co najmniej równy stopniowi mianownika, zacznij od dzielenia wielomianów. Pozostały ułamek ma licznik niższego stopnia od mianownika.
 
 ::: {.integral-theorem}
 **Twierdzenie. Rozkład na ułamki proste**
 
-Ułamek wymierny o liczniku stopnia niższego niż mianownik można rozłożyć na sumę ułamków prostych. Dla czynnika $(x-a)^m$ w mianowniku występują składniki $A_k/(x-a)^k$, gdzie $k=1,\ldots,m$. Dla nierozkładalnego nad $\mathbb R$ czynnika kwadratowego $q(x)^m$ występują składniki $(B_kx+D_k)/q(x)^k$ dla tych samych potęg.
+Niech $P,Q$ będą wielomianami, $Q\not\equiv 0$ oraz
+stopień wielomianu $P$ jest mniejszy niż stopień wielomianu $Q$. Wówczas funkcję wymierną
+
+$$
+R(x)=\frac{P(x)}{Q(x)}
+$$
+
+można jednoznacznie rozłożyć na sumę ułamków prostych
+według następujących zasad:
+
+1. Każdemu czynnikowi liniowemu $(x-a)^m$
+   występującemu w rozkładzie mianownika na czynniki
+   nierozkładalne odpowiada suma
+
+   $$
+   \frac{A_1}{x-a}
+   +\frac{A_2}{(x-a)^2}
+   +\ldots
+   +\frac{A_m}{(x-a)^m}.
+   $$
+
+2. Każdemu czynnikowi kwadratowemu $q(x)^m$,
+   gdzie $q(x)=x^2+bx+c$ jest wielomianem
+   nierozkładalnym, odpowiada suma
+
+   $$
+   \frac{B_1x+D_1}{q(x)}
+   +\frac{B_2x+D_2}{q(x)^2}
+   +\ldots
+   +\frac{B_mx+D_m}{q(x)^m}.
+   $$
+
+Wszystkie współczynniki $A_k,B_k,D_k$ są liczbami
+rzeczywistymi i są jednoznacznie wyznaczone.
 :::
 
 **Przykład.** Rozkładamy $x^2-1=(x-1)(x+1)$ i szukamy współczynników $A,B$ spełniających
@@ -24,25 +53,23 @@ $$
 \frac{1}{x^2-1}=\frac{A}{x-1}+\frac{B}{x+1}.
 $$
 
-Po pomnożeniu przez mianownik otrzymujemy tożsamość wielomianową $1=A(x+1)+B(x-1)$. Dla $x=1$ wynika z niej $A=1/2$, a dla $x=-1$ otrzymujemy $B=-1/2$. Zatem
+Po pomnożeniu przez wspólny mianownik otrzymujemy tożsamość wielomianową $1=A(x+1)+B(x-1)$. Dla $x=1$ wynika z niej $A=1/2$, a dla $x=-1$ otrzymujemy $B=-1/2$. Zatem
 
 $$
 \int\frac{dx}{x^2-1}=\frac12\ln|x-1|-\frac12\ln|x+1|+C.
 $$
 
-Stałą wybieramy osobno na każdym z trzech przedziałów dziedziny.
+Na koniec zwróćmy uwagę, że stałą mozna wybrać osobno na każdym z trzech przedziałów dziedziny.
 
-## Przykład z mianownikiem kwadratowym
+**Przykład**
 
-Jeśli licznik jest wielokrotnością pochodnej mianownika, użyj podstawienia. Przy stałym liczniku i mianowniku postaci $1+x^2$ skorzystaj z pochodnej funkcji $\arctan$. Na przykład
+Jeżeli w wyrażeniu wymiernym licznik jest wielokrotnością pochodnej mianownika, to całkę można obliczyć przez podstawienie.
 
 $$
-\int\frac{x+2}{1+x^2}\,dx=\frac12\ln(1+x^2)+2\arctan x+C.
+\int\frac{x+2}{1+x^2}\,dx= \int\frac{x}{1+x^2}\,dx + 2\int\frac{1}{1+x^2}\,dx = \frac12\ln(1+x^2)+2\arctan x+C.
 $$
 
 ## Ćwiczenia interaktywne
-
-W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk **Sprawdź** daje podpowiedź lub wyjaśnienie.
 
 ~~~{=html}
 <div data-choice-quiz>
@@ -60,7 +87,7 @@ W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie popraw
   <fieldset class="border rounded p-3 mb-3"
             data-hint="Uwzględnij obie potęgi czynnika liniowego i licznik stopnia niższego od czynnika kwadratowego."
             data-explanation="Czynnik liniowy daje mianowniki x − 1 i (x − 1)². Nad x² + 1 zapisujemy licznik liniowy.">
-    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Które składniki przewiduje ogólna postać rozkładu ułamka właściwego z mianownikiem \((x-1)^2(x^2+1)\)? Zaznacz wszystkie pasujące.</legend>
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Które z poniższych wyrażeń mogą wystąpić w mianownikach ułamków prostych rozkładu wyrażenia z mianownikiem \((x-1)^2(x^2+1)\)? Zaznacz wszystkie pasujące.</legend>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka" data-correct> \(\frac{A}{x-1}\)</label>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka"> \(\frac{Bx+C}{(x^2+1)^2}\)</label>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka" data-correct> \(\frac{D}{(x-1)^2}\)</label>
@@ -75,6 +102,6 @@ W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie popraw
 
 ## Zadania do wykonania
 
-1. Rozłóż $\frac{1}{(x-1)(x+3)}$ na ułamki proste i oblicz całkę nieoznaczoną. Podaj przedziały, na których obowiązuje wzór.
+1. Rozłóż $\frac{1}{(x-1)(x+3)}$ na ułamki proste i oblicz całkę nieoznaczoną.
 2. Podziel licznik przez mianownik w wyrażeniu $\frac{x^2+1}{x-2}$, a następnie oblicz jego całkę nieoznaczoną.
-3. Rozłóż $\frac{1}{x(x+1)^2}$ na ułamki proste, uwzględniając składniki z mianownikami $x+1$ i $(x+1)^2$. Oblicz całkę nieoznaczoną.
+3. Rozłóż $\frac{1}{x(x+1)^2}$ na sumę ułamków prostych. Oblicz całkę nieoznaczoną.

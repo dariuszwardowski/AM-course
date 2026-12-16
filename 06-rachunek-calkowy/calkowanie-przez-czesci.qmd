@@ -1,20 +1,20 @@
 # Całkowanie przez części {.unnumbered}
 
-Gdy całkujemy iloczyn, warto sprawdzić, czy jeden czynnik upraszcza się po zróżniczkowaniu, a drugi łatwo scałkować.
+Metodę całkowania przez części stosujemy, gdy funkcja podcałkowa jest iloczynem dwóch funkcji, z których jedna po zróżniczkowaniu staje się prostsza, a druga po całkowaniu nie komplikuje się.
 
 ::: {.integral-theorem}
 **Twierdzenie. Całkowanie przez części**
 
-Jeżeli $u$ i $v$ mają ciągłe pochodne na przedziale, to
+Niech $u$, $v$ będą funkcjami różniczkowalnymi na przedziale $I$. Jeżeli $u$ i $v$ mają ciągłe pochodne, to
 
 $$
 \int u(x)v'(x)\,dx=u(x)v(x)-\int u'(x)v(x)\,dx.
 $$
 
-W skrócie $\int u\,dv=uv-\int v\,du$. Po wyznaczeniu całki po prawej stronie dopisujemy jedną stałą $C$.
+W skrócie $\int u\,dv=uv-\int v\,du$.
 :::
 
-## Przykład z iloczynem
+**Przykład** Obliczyć całkę nieoznaczoną $\int xe^x\,dx$.
 
 W całce $\int xe^x\,dx$ wybieramy $u=x$ i $dv=e^x\,dx$. Wtedy $du=dx$ oraz $v=e^x$, a nowa całka zawiera już tylko funkcję wykładniczą.
 
@@ -22,17 +22,15 @@ $$
 \int xe^x\,dx=xe^x-\int e^x\,dx=(x-1)e^x+C.
 $$
 
-## Przykład z logarytmem
+**Przykład** Obliczyć całkę nieoznaczoną $\int \ln x\,dx$.
 
-Na $(0,\infty)$ zapisujemy $\ln x$ jako iloczyn $\ln x\cdot 1$. Wybieramy $u=\ln x$ i $dv=dx$, więc $du=dx/x$ i $v=x$.
+Wyrażenie pod całką $\ln x$ możemy zapisać jako iloczyn $\ln x\cdot 1$. Wybieramy $u=\ln x$ i $dv=dx$, więc $du=dx/x$ i $v=x$. Po zastosowaniu wzoru na całkowanie przez części otrzymujemy
 
 $$
 \int \ln x\,dx=x\ln x-\int 1\,dx=x\ln x-x+C.
 $$
 
 ## Ćwiczenia interaktywne
-
-W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk **Sprawdź** daje podpowiedź lub wyjaśnienie.
 
 ~~~{=html}
 <div data-choice-quiz>
@@ -50,7 +48,7 @@ W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie popraw
   <fieldset class="border rounded p-3 mb-3"
             data-hint="Oblicz pochodną ln x i znajdź jedną funkcję pierwotną x."
             data-explanation="Z u = ln x wynika du = dx/x. Wybieramy v = x²/2, zatem v du = (x/2) dx.">
-    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Całkujemy \(\int x\ln x\,dx\) na \((0,\infty)\), przyjmując \(u=\ln x\) i \(dv=x\,dx\). Zaznacz wszystkie poprawne stwierdzenia.</legend>
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Całkujemy \(\int x\ln x\,dx\) przyjmując \(u=\ln x\) i \(dv=x\,dx\). Zaznacz wszystkie poprawne stwierdzenia.</legend>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-czesci-kilka" data-correct> \(du=\frac{dx}{x}\)</label>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-czesci-kilka" data-correct> Można przyjąć \(v=\frac{x^2}{2}\).</label>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-czesci-kilka"> Można przyjąć \(v=\ln x\).</label>
@@ -66,5 +64,5 @@ W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie popraw
 ## Zadania do wykonania
 
 1. Oblicz $\int x\sin x\,dx$, wybierając $u=x$ i $dv=\sin x\,dx$.
-2. Oblicz $\int x\ln x\,dx$ na $(0,\infty)$. Wybierz czynnik, który po zróżniczkowaniu uprości nową całkę.
+2. Oblicz $\int x\ln x\,dx$.
 3. Oblicz $\int x^2e^x\,dx$, stosując całkowanie przez części dwukrotnie. Sprawdź wynik przez różniczkowanie.
