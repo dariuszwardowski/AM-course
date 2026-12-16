@@ -121,18 +121,7 @@
     "href": "06-rachunek-calkowy/podstawienie.html",
     "title": "Całkowanie przez podstawienie",
     "section": "",
-    "text": "Przykład z funkcją wykładniczą\nPodstawienie przydaje się, gdy wewnątrz złożenia występuje funkcja, której pochodną widać w pozostałej części wyrażenia.\nW całce \\(\\int x e^{x^2}\\,dx\\) wykładnikiem jest \\(x^2\\), a jego pochodna \\(2x\\) różni się od czynnika \\(x\\) tylko stałą. Dla \\(u=x^2\\) mamy \\(du=2x\\,dx\\), więc\n\\[\n\\int x e^{x^2}\\,dx\n=\\frac12\\int e^u\\,du\n=\\frac12e^{x^2}+C.\n\\]\nPo całkowaniu wróć do zmiennej \\(x\\) i sprawdź wynik przez różniczkowanie.",
-    "crumbs": [
-      "6 Rachunek całkowy",
-      "Całkowanie przez podstawienie"
-    ]
-  },
-  {
-    "objectID": "06-rachunek-calkowy/podstawienie.html#przykład-z-mianownikiem",
-    "href": "06-rachunek-calkowy/podstawienie.html#przykład-z-mianownikiem",
-    "title": "Całkowanie przez podstawienie",
-    "section": "Przykład z mianownikiem",
-    "text": "Przykład z mianownikiem\nW całce \\(\\int \\frac{3}{2x-5}\\,dx\\) podstawiamy \\(u=2x-5\\). Ponieważ \\(du=2\\,dx\\), otrzymujemy\n\\[\n\\int \\frac{3}{2x-5}\\,dx\n=\\frac32\\int \\frac{du}{u}\n=\\frac32\\ln|2x-5|+C.\n\\]\nWzór stosujemy na każdym z przedziałów wyznaczonych przez \\(x=5/2\\). Wartość bezwzględna uwzględnia oba znaki wyrażenia \\(2x-5\\).",
+    "text": "Ćwiczenia interaktywne\nMetoda całkowania przez podstawienie przydaje się, gdy pod znakiem całki znajduje się iloczyn funkcji, z których jedna jest pochodną funkcji wewnętrznej drugiej funkcji.\nPrzykład Obliczyć całkę niezoznaczoną \\(\\int x e^{x^2}\\,dx\\).\nW całce \\(\\int x e^{x^2}\\,dx\\) wykładnikiem jest \\(x^2\\), a jego pochodna \\(2x\\) różni się od czynnika \\(x\\) tylko stałą. Dla \\(u=x^2\\) mamy \\(du=2x\\,dx\\), więc\n\\[\n\\int x e^{x^2}\\,dx\n=\\frac12\\int e^u\\,du\n=\\frac12e^{x^2}+C.\n\\]\nPrzykład Obliczyć całkę nieoznaczoną \\(\\int \\frac{3}{2x-5}\\,dx\\).\nW całce \\(\\int \\frac{3}{2x-5}\\,dx\\) podstawiamy \\(u=2x-5\\). Ponieważ \\(du=2\\,dx\\), otrzymujemy\n\\[\n\\int \\frac{3}{2x-5}\\,dx\n=\\frac32\\int \\frac{du}{u}\n=\\frac32\\ln|2x-5|+C.\n\\]",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie przez podstawienie"
@@ -142,8 +131,8 @@
     "objectID": "06-rachunek-calkowy/podstawienie.html#ćwiczenia-interaktywne",
     "href": "06-rachunek-calkowy/podstawienie.html#ćwiczenia-interaktywne",
     "title": "Całkowanie przez podstawienie",
-    "section": "Ćwiczenia interaktywne",
-    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Wybierz wynik całkowania \\(\\int\\cos(3x+1)\\,dx\\).\n     \\(\\frac13\\sin(3x+1)+C\\)\n     \\(3\\sin(3x+1)+C\\)\n     \\(-\\frac13\\sin(3x+1)+C\\)\n    Sprawdź\n    \n  \n\n  \n    Zaznacz wszystkie poprawne kroki przy podstawieniu \\(u=x^3\\) w całce \\(\\int 6x^2\\cos(x^3)\\,dx\\).\n     \\(du=x^2\\,dx\\)\n     \\(du=3x^2\\,dx\\)\n     Po podstawieniu otrzymujemy \\(\\int 2\\cos u\\,du\\).\n     Po podstawieniu otrzymujemy \\(\\int 6\\cos u\\,du\\).\n    Sprawdź",
+    "section": "",
+    "text": "Wybierz wynik całkowania \\(\\int\\cos(3x+1)\\,dx\\).\n     \\(\\frac13\\sin(3x+1)+C\\)\n     \\(3\\sin(3x+1)+C\\)\n     \\(-\\frac13\\sin(3x+1)+C\\)\n    Sprawdź\n    \n  \n\n  \n    Zaznacz wszystkie poprawne kroki przy podstawieniu \\(u=x^3\\) w całce \\(\\int 6x^2\\cos(x^3)\\,dx\\).\n     \\(du=x^2\\,dx\\)\n     \\(du=3x^2\\,dx\\)\n     Po podstawieniu otrzymujemy \\(\\int 2\\cos u\\,du\\).\n     Po podstawieniu otrzymujemy \\(\\int 6\\cos u\\,du\\).\n    Sprawdź",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie przez podstawienie"
@@ -154,7 +143,7 @@
     "href": "06-rachunek-calkowy/podstawienie.html#zadania-do-wykonania",
     "title": "Całkowanie przez podstawienie",
     "section": "Zadania do wykonania",
-    "text": "Zadania do wykonania\n\nOblicz \\(\\int 2x\\cos(x^2+3)\\,dx\\), przyjmując \\(u=x^2+3\\).\nOblicz \\(\\int(3x-2)^4\\,dx\\). Zapisz podstawienie i sprawdź wynik przez różniczkowanie.\nOblicz \\(\\int \\frac{x}{x^2-4}\\,dx\\). Podaj przedziały, na których można niezależnie wybrać stałą całkowania.",
+    "text": "Zadania do wykonania\n\nOblicz \\(\\int 2x\\cos(x^2+3)\\,dx\\), przyjmując \\(u=x^2+3\\).\nOblicz \\(\\int(3x-2)^4\\,dx\\). Zapisz podstawienie i sprawdź wynik przez różniczkowanie.\nOblicz \\(\\int \\frac{x}{x^2-4}\\,dx\\).",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie przez podstawienie"
@@ -165,18 +154,7 @@
     "href": "06-rachunek-calkowy/calkowanie-przez-czesci.html",
     "title": "Całkowanie przez części",
     "section": "",
-    "text": "Przykład z iloczynem\nGdy całkujemy iloczyn, warto sprawdzić, czy jeden czynnik upraszcza się po zróżniczkowaniu, a drugi łatwo scałkować.\nW całce \\(\\int xe^x\\,dx\\) wybieramy \\(u=x\\) i \\(dv=e^x\\,dx\\). Wtedy \\(du=dx\\) oraz \\(v=e^x\\), a nowa całka zawiera już tylko funkcję wykładniczą.\n\\[\n\\int xe^x\\,dx=xe^x-\\int e^x\\,dx=(x-1)e^x+C.\n\\]",
-    "crumbs": [
-      "6 Rachunek całkowy",
-      "Całkowanie przez części"
-    ]
-  },
-  {
-    "objectID": "06-rachunek-calkowy/calkowanie-przez-czesci.html#przykład-z-logarytmem",
-    "href": "06-rachunek-calkowy/calkowanie-przez-czesci.html#przykład-z-logarytmem",
-    "title": "Całkowanie przez części",
-    "section": "Przykład z logarytmem",
-    "text": "Przykład z logarytmem\nNa \\((0,\\infty)\\) zapisujemy \\(\\ln x\\) jako iloczyn \\(\\ln x\\cdot 1\\). Wybieramy \\(u=\\ln x\\) i \\(dv=dx\\), więc \\(du=dx/x\\) i \\(v=x\\).\n\\[\n\\int \\ln x\\,dx=x\\ln x-\\int 1\\,dx=x\\ln x-x+C.\n\\]",
+    "text": "Ćwiczenia interaktywne\nMetodę całkowania przez części stosujemy, gdy funkcja podcałkowa jest iloczynem dwóch funkcji, z których jedna po zróżniczkowaniu staje się prostsza, a druga po całkowaniu nie komplikuje się.\nPrzykład Obliczyć całkę nieoznaczoną \\(\\int xe^x\\,dx\\).\nW całce \\(\\int xe^x\\,dx\\) wybieramy \\(u=x\\) i \\(dv=e^x\\,dx\\). Wtedy \\(du=dx\\) oraz \\(v=e^x\\), a nowa całka zawiera już tylko funkcję wykładniczą.\n\\[\n\\int xe^x\\,dx=xe^x-\\int e^x\\,dx=(x-1)e^x+C.\n\\]\nPrzykład Obliczyć całkę nieoznaczoną \\(\\int \\ln x\\,dx\\).\nWyrażenie pod całką \\(\\ln x\\) możemy zapisać jako iloczyn \\(\\ln x\\cdot 1\\). Wybieramy \\(u=\\ln x\\) i \\(dv=dx\\), więc \\(du=dx/x\\) i \\(v=x\\). Po zastosowaniu wzoru na całkowanie przez części otrzymujemy\n\\[\n\\int \\ln x\\,dx=x\\ln x-\\int 1\\,dx=x\\ln x-x+C.\n\\]",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie przez części"
@@ -186,8 +164,8 @@
     "objectID": "06-rachunek-calkowy/calkowanie-przez-czesci.html#ćwiczenia-interaktywne",
     "href": "06-rachunek-calkowy/calkowanie-przez-czesci.html#ćwiczenia-interaktywne",
     "title": "Całkowanie przez części",
-    "section": "Ćwiczenia interaktywne",
-    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Dla \\(\\int x e^{2x}\\,dx\\) wybieramy \\(u=x\\), \\(dv=e^{2x}\\,dx\\). Którą funkcję \\(v\\) można przyjąć?\n     \\(e^{2x}\\)\n     \\(2e^{2x}\\)\n     \\(\\frac12e^{2x}\\)\n    Sprawdź\n    \n  \n\n  \n    Całkujemy \\(\\int x\\ln x\\,dx\\) na \\((0,\\infty)\\), przyjmując \\(u=\\ln x\\) i \\(dv=x\\,dx\\). Zaznacz wszystkie poprawne stwierdzenia.\n     \\(du=\\frac{dx}{x}\\)\n     Można przyjąć \\(v=\\frac{x^2}{2}\\).\n     Można przyjąć \\(v=\\ln x\\).\n     \\(v\\,du=\\frac{x^3}{2}\\,dx\\)\n    Sprawdź",
+    "section": "",
+    "text": "Dla \\(\\int x e^{2x}\\,dx\\) wybieramy \\(u=x\\), \\(dv=e^{2x}\\,dx\\). Którą funkcję \\(v\\) można przyjąć?\n     \\(e^{2x}\\)\n     \\(2e^{2x}\\)\n     \\(\\frac12e^{2x}\\)\n    Sprawdź\n    \n  \n\n  \n    Całkujemy \\(\\int x\\ln x\\,dx\\) przyjmując \\(u=\\ln x\\) i \\(dv=x\\,dx\\). Zaznacz wszystkie poprawne stwierdzenia.\n     \\(du=\\frac{dx}{x}\\)\n     Można przyjąć \\(v=\\frac{x^2}{2}\\).\n     Można przyjąć \\(v=\\ln x\\).\n     \\(v\\,du=\\frac{x^3}{2}\\,dx\\)\n    Sprawdź",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie przez części"
@@ -198,7 +176,7 @@
     "href": "06-rachunek-calkowy/calkowanie-przez-czesci.html#zadania-do-wykonania",
     "title": "Całkowanie przez części",
     "section": "Zadania do wykonania",
-    "text": "Zadania do wykonania\n\nOblicz \\(\\int x\\sin x\\,dx\\), wybierając \\(u=x\\) i \\(dv=\\sin x\\,dx\\).\nOblicz \\(\\int x\\ln x\\,dx\\) na \\((0,\\infty)\\). Wybierz czynnik, który po zróżniczkowaniu uprości nową całkę.\nOblicz \\(\\int x^2e^x\\,dx\\), stosując całkowanie przez części dwukrotnie. Sprawdź wynik przez różniczkowanie.",
+    "text": "Zadania do wykonania\n\nOblicz \\(\\int x\\sin x\\,dx\\), wybierając \\(u=x\\) i \\(dv=\\sin x\\,dx\\).\nOblicz \\(\\int x\\ln x\\,dx\\).\nOblicz \\(\\int x^2e^x\\,dx\\), stosując całkowanie przez części dwukrotnie. Sprawdź wynik przez różniczkowanie.",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie przez części"
@@ -209,29 +187,7 @@
     "href": "06-rachunek-calkowy/funkcje-wymierne.html",
     "title": "Całkowanie funkcji wymiernych",
     "section": "",
-    "text": "Rozkład na ułamki proste\nJeżeli stopień licznika jest co najmniej równy stopniowi mianownika, zacznij od dzielenia wielomianów. Pozostały ułamek ma licznik niższego stopnia od mianownika.\nPrzykład. Rozkładamy \\(x^2-1=(x-1)(x+1)\\) i szukamy współczynników \\(A,B\\) spełniających\n\\[\n\\frac{1}{x^2-1}=\\frac{A}{x-1}+\\frac{B}{x+1}.\n\\]\nPo pomnożeniu przez mianownik otrzymujemy tożsamość wielomianową \\(1=A(x+1)+B(x-1)\\). Dla \\(x=1\\) wynika z niej \\(A=1/2\\), a dla \\(x=-1\\) otrzymujemy \\(B=-1/2\\). Zatem\n\\[\n\\int\\frac{dx}{x^2-1}=\\frac12\\ln|x-1|-\\frac12\\ln|x+1|+C.\n\\]\nStałą wybieramy osobno na każdym z trzech przedziałów dziedziny.",
-    "crumbs": [
-      "6 Rachunek całkowy",
-      "Całkowanie funkcji wymiernych"
-    ]
-  },
-  {
-    "objectID": "06-rachunek-calkowy/funkcje-wymierne.html#rozkład-na-ułamki-proste",
-    "href": "06-rachunek-calkowy/funkcje-wymierne.html#rozkład-na-ułamki-proste",
-    "title": "Całkowanie funkcji wymiernych",
-    "section": "",
-    "text": "Twierdzenie. Rozkład na ułamki proste\nUłamek wymierny o liczniku stopnia niższego niż mianownik można rozłożyć na sumę ułamków prostych. Dla czynnika \\((x-a)^m\\) w mianowniku występują składniki \\(A_k/(x-a)^k\\), gdzie \\(k=1,\\ldots,m\\). Dla nierozkładalnego nad \\(\\mathbb R\\) czynnika kwadratowego \\(q(x)^m\\) występują składniki \\((B_kx+D_k)/q(x)^k\\) dla tych samych potęg.",
-    "crumbs": [
-      "6 Rachunek całkowy",
-      "Całkowanie funkcji wymiernych"
-    ]
-  },
-  {
-    "objectID": "06-rachunek-calkowy/funkcje-wymierne.html#przykład-z-mianownikiem-kwadratowym",
-    "href": "06-rachunek-calkowy/funkcje-wymierne.html#przykład-z-mianownikiem-kwadratowym",
-    "title": "Całkowanie funkcji wymiernych",
-    "section": "Przykład z mianownikiem kwadratowym",
-    "text": "Przykład z mianownikiem kwadratowym\nJeśli licznik jest wielokrotnością pochodnej mianownika, użyj podstawienia. Przy stałym liczniku i mianowniku postaci \\(1+x^2\\) skorzystaj z pochodnej funkcji \\(\\arctan\\). Na przykład\n\\[\n\\int\\frac{x+2}{1+x^2}\\,dx=\\frac12\\ln(1+x^2)+2\\arctan x+C.\n\\]",
+    "text": "Ćwiczenia interaktywne\nPrzykład. Rozkładamy \\(x^2-1=(x-1)(x+1)\\) i szukamy współczynników \\(A,B\\) spełniających\n\\[\n\\frac{1}{x^2-1}=\\frac{A}{x-1}+\\frac{B}{x+1}.\n\\]\nPo pomnożeniu przez wspólny mianownik otrzymujemy tożsamość wielomianową \\(1=A(x+1)+B(x-1)\\). Dla \\(x=1\\) wynika z niej \\(A=1/2\\), a dla \\(x=-1\\) otrzymujemy \\(B=-1/2\\). Zatem\n\\[\n\\int\\frac{dx}{x^2-1}=\\frac12\\ln|x-1|-\\frac12\\ln|x+1|+C.\n\\]\nNa koniec zwróćmy uwagę, że stałą mozna wybrać osobno na każdym z trzech przedziałów dziedziny.\nPrzykład\nJeżeli w wyrażeniu wymiernym licznik jest wielokrotnością pochodnej mianownika, to całkę można obliczyć przez podstawienie.\n\\[\n\\int\\frac{x+2}{1+x^2}\\,dx= \\int\\frac{x}{1+x^2}\\,dx + 2\\int\\frac{1}{1+x^2}\\,dx = \\frac12\\ln(1+x^2)+2\\arctan x+C.\n\\]",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie funkcji wymiernych"
@@ -241,8 +197,8 @@
     "objectID": "06-rachunek-calkowy/funkcje-wymierne.html#ćwiczenia-interaktywne",
     "href": "06-rachunek-calkowy/funkcje-wymierne.html#ćwiczenia-interaktywne",
     "title": "Całkowanie funkcji wymiernych",
-    "section": "Ćwiczenia interaktywne",
-    "text": "Ćwiczenia interaktywne\nW pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk Sprawdź daje podpowiedź lub wyjaśnienie.\n\n  \n    Wybierz poprawny rozkład \\(\\frac{x+1}{x(x+2)}\\) na ułamki proste.\n     \\(\\frac{1}{2x}-\\frac{1}{2(x+2)}\\)\n     \\(\\frac{1}{2x}+\\frac{1}{2(x+2)}\\)\n     \\(\\frac{1}{x}+\\frac{1}{x+2}\\)\n    Sprawdź\n    \n  \n\n  \n    Które składniki przewiduje ogólna postać rozkładu ułamka właściwego z mianownikiem \\((x-1)^2(x^2+1)\\)? Zaznacz wszystkie pasujące.\n     \\(\\frac{A}{x-1}\\)\n     \\(\\frac{Bx+C}{(x^2+1)^2}\\)\n     \\(\\frac{D}{(x-1)^2}\\)\n     \\(\\frac{Ex+F}{x^2+1}\\)\n    Sprawdź",
+    "section": "",
+    "text": "Wybierz poprawny rozkład \\(\\frac{x+1}{x(x+2)}\\) na ułamki proste.\n     \\(\\frac{1}{2x}-\\frac{1}{2(x+2)}\\)\n     \\(\\frac{1}{2x}+\\frac{1}{2(x+2)}\\)\n     \\(\\frac{1}{x}+\\frac{1}{x+2}\\)\n    Sprawdź\n    \n  \n\n  \n    Które z poniższych wyrażeń mogą wystąpić w mianownikach ułamków prostych rozkładu wyrażenia z mianownikiem \\((x-1)^2(x^2+1)\\)? Zaznacz wszystkie pasujące.\n     \\(\\frac{A}{x-1}\\)\n     \\(\\frac{Bx+C}{(x^2+1)^2}\\)\n     \\(\\frac{D}{(x-1)^2}\\)\n     \\(\\frac{Ex+F}{x^2+1}\\)\n    Sprawdź",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie funkcji wymiernych"
@@ -253,7 +209,7 @@
     "href": "06-rachunek-calkowy/funkcje-wymierne.html#zadania-do-wykonania",
     "title": "Całkowanie funkcji wymiernych",
     "section": "Zadania do wykonania",
-    "text": "Zadania do wykonania\n\nRozłóż \\(\\frac{1}{(x-1)(x+3)}\\) na ułamki proste i oblicz całkę nieoznaczoną. Podaj przedziały, na których obowiązuje wzór.\nPodziel licznik przez mianownik w wyrażeniu \\(\\frac{x^2+1}{x-2}\\), a następnie oblicz jego całkę nieoznaczoną.\nRozłóż \\(\\frac{1}{x(x+1)^2}\\) na ułamki proste, uwzględniając składniki z mianownikami \\(x+1\\) i \\((x+1)^2\\). Oblicz całkę nieoznaczoną.",
+    "text": "Zadania do wykonania\n\nRozłóż \\(\\frac{1}{(x-1)(x+3)}\\) na ułamki proste i oblicz całkę nieoznaczoną.\nPodziel licznik przez mianownik w wyrażeniu \\(\\frac{x^2+1}{x-2}\\), a następnie oblicz jego całkę nieoznaczoną.\nRozłóż \\(\\frac{1}{x(x+1)^2}\\) na sumę ułamków prostych. Oblicz całkę nieoznaczoną.",
     "crumbs": [
       "6 Rachunek całkowy",
       "Całkowanie funkcji wymiernych"

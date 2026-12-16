@@ -240,9 +240,7 @@ window.Quarto = {
     <h2 id="toc-title">Spis treści</h2>
    
   <ul>
-  <li><a href="#przykład-z-funkcją-wykładniczą" id="toc-przykład-z-funkcją-wykładniczą" class="nav-link active" data-scroll-target="#przykład-z-funkcją-wykładniczą">Przykład z funkcją wykładniczą</a></li>
-  <li><a href="#przykład-z-mianownikiem" id="toc-przykład-z-mianownikiem" class="nav-link" data-scroll-target="#przykład-z-mianownikiem">Przykład z mianownikiem</a></li>
-  <li><a href="#ćwiczenia-interaktywne" id="toc-ćwiczenia-interaktywne" class="nav-link" data-scroll-target="#ćwiczenia-interaktywne">Ćwiczenia interaktywne</a></li>
+  <li><a href="#ćwiczenia-interaktywne" id="toc-ćwiczenia-interaktywne" class="nav-link active" data-scroll-target="#ćwiczenia-interaktywne">Ćwiczenia interaktywne</a></li>
   <li><a href="#zadania-do-wykonania" id="toc-zadania-do-wykonania" class="nav-link" data-scroll-target="#zadania-do-wykonania">Zadania do wykonania</a></li>
   </ul>
 </nav>
@@ -269,37 +267,30 @@ window.Quarto = {
 </header>
 
 
-<p>Podstawienie przydaje się, gdy wewnątrz złożenia występuje funkcja, której pochodną widać w pozostałej części wyrażenia.</p>
+<p>Metoda całkowania przez podstawienie przydaje się, gdy pod znakiem całki znajduje się iloczyn funkcji, z których jedna jest pochodną funkcji wewnętrznej drugiej funkcji.</p>
 <div class="integral-theorem">
 <p><strong>Twierdzenie. Całkowanie przez podstawienie</strong></p>
-<p>Niech <span class="math inline">\(F'=f\)</span> na przedziale <span class="math inline">\(J\)</span> i niech <span class="math inline">\(g\)</span> będzie różniczkowalna na przedziale <span class="math inline">\(I\)</span>, z wartościami w <span class="math inline">\(J\)</span>. Wtedy na <span class="math inline">\(I\)</span></p>
+<p>Niech <span class="math inline">\(F\)</span> będzie funkcją pierwotną funkcji <span class="math inline">\(f\colon J\to\mathbb{R}\)</span>, <span class="math inline">\(J\subset \mathbb{R}\)</span> i niech <span class="math inline">\(g\colon I\to J\)</span>, <span class="math inline">\(I\subset \mathbb{R}\)</span> będzie funkcją różniczkowalną. Wtedy</p>
 <p><span class="math display">\[
-\int f(g(x))g'(x)\,dx=F(g(x))+C.
+\int f(g(x))g'(x)\,dx=F(g(x))+C \text{ dla } x\in I.
 \]</span></p>
 </div>
-<section id="przykład-z-funkcją-wykładniczą" class="level2">
-<h2 class="anchored" data-anchor-id="przykład-z-funkcją-wykładniczą">Przykład z funkcją wykładniczą</h2>
+<p><strong>Przykład</strong> Obliczyć całkę niezoznaczoną <span class="math inline">\(\int x e^{x^2}\,dx\)</span>.</p>
 <p>W całce <span class="math inline">\(\int x e^{x^2}\,dx\)</span> wykładnikiem jest <span class="math inline">\(x^2\)</span>, a jego pochodna <span class="math inline">\(2x\)</span> różni się od czynnika <span class="math inline">\(x\)</span> tylko stałą. Dla <span class="math inline">\(u=x^2\)</span> mamy <span class="math inline">\(du=2x\,dx\)</span>, więc</p>
 <p><span class="math display">\[
 \int x e^{x^2}\,dx
 =\frac12\int e^u\,du
 =\frac12e^{x^2}+C.
 \]</span></p>
-<p>Po całkowaniu wróć do zmiennej <span class="math inline">\(x\)</span> i sprawdź wynik przez różniczkowanie.</p>
-</section>
-<section id="przykład-z-mianownikiem" class="level2">
-<h2 class="anchored" data-anchor-id="przykład-z-mianownikiem">Przykład z mianownikiem</h2>
+<p><strong>Przykład</strong> Obliczyć całkę nieoznaczoną <span class="math inline">\(\int \frac{3}{2x-5}\,dx\)</span>.</p>
 <p>W całce <span class="math inline">\(\int \frac{3}{2x-5}\,dx\)</span> podstawiamy <span class="math inline">\(u=2x-5\)</span>. Ponieważ <span class="math inline">\(du=2\,dx\)</span>, otrzymujemy</p>
 <p><span class="math display">\[
 \int \frac{3}{2x-5}\,dx
 =\frac32\int \frac{du}{u}
 =\frac32\ln|2x-5|+C.
 \]</span></p>
-<p>Wzór stosujemy na każdym z przedziałów wyznaczonych przez <span class="math inline">\(x=5/2\)</span>. Wartość bezwzględna uwzględnia oba znaki wyrażenia <span class="math inline">\(2x-5\)</span>.</p>
-</section>
 <section id="ćwiczenia-interaktywne" class="level2">
 <h2 class="anchored" data-anchor-id="ćwiczenia-interaktywne">Ćwiczenia interaktywne</h2>
-<p>W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk <strong>Sprawdź</strong> daje podpowiedź lub wyjaśnienie.</p>
 <div data-choice-quiz="">
   <fieldset class="border rounded p-3 mb-3" data-hint="Dla u = 3x + 1 mamy du = 3 dx." data-explanation="Podstawienie daje ⅓ razy całkę z cos u. Po powrocie do x otrzymujemy ⅓ sin(3x + 1) + C.">
     <legend class="float-none w-auto px-2 fs-6 fw-semibold">Wybierz wynik całkowania \(\int\cos(3x+1)\,dx\).</legend>
@@ -350,7 +341,7 @@ window.Quarto = {
 <ol type="1">
 <li>Oblicz <span class="math inline">\(\int 2x\cos(x^2+3)\,dx\)</span>, przyjmując <span class="math inline">\(u=x^2+3\)</span>.</li>
 <li>Oblicz <span class="math inline">\(\int(3x-2)^4\,dx\)</span>. Zapisz podstawienie i sprawdź wynik przez różniczkowanie.</li>
-<li>Oblicz <span class="math inline">\(\int \frac{x}{x^2-4}\,dx\)</span>. Podaj przedziały, na których można niezależnie wybrać stałą całkowania.</li>
+<li>Oblicz <span class="math inline">\(\int \frac{x}{x^2-4}\,dx\)</span>.</li>
 </ol>
 
 

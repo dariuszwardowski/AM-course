@@ -240,9 +240,7 @@ window.Quarto = {
     <h2 id="toc-title">Spis treści</h2>
    
   <ul>
-  <li><a href="#przykład-z-iloczynem" id="toc-przykład-z-iloczynem" class="nav-link active" data-scroll-target="#przykład-z-iloczynem">Przykład z iloczynem</a></li>
-  <li><a href="#przykład-z-logarytmem" id="toc-przykład-z-logarytmem" class="nav-link" data-scroll-target="#przykład-z-logarytmem">Przykład z logarytmem</a></li>
-  <li><a href="#ćwiczenia-interaktywne" id="toc-ćwiczenia-interaktywne" class="nav-link" data-scroll-target="#ćwiczenia-interaktywne">Ćwiczenia interaktywne</a></li>
+  <li><a href="#ćwiczenia-interaktywne" id="toc-ćwiczenia-interaktywne" class="nav-link active" data-scroll-target="#ćwiczenia-interaktywne">Ćwiczenia interaktywne</a></li>
   <li><a href="#zadania-do-wykonania" id="toc-zadania-do-wykonania" class="nav-link" data-scroll-target="#zadania-do-wykonania">Zadania do wykonania</a></li>
   </ul>
 </nav>
@@ -269,32 +267,27 @@ window.Quarto = {
 </header>
 
 
-<p>Gdy całkujemy iloczyn, warto sprawdzić, czy jeden czynnik upraszcza się po zróżniczkowaniu, a drugi łatwo scałkować.</p>
+<p>Metodę całkowania przez części stosujemy, gdy funkcja podcałkowa jest iloczynem dwóch funkcji, z których jedna po zróżniczkowaniu staje się prostsza, a druga po całkowaniu nie komplikuje się.</p>
 <div class="integral-theorem">
 <p><strong>Twierdzenie. Całkowanie przez części</strong></p>
-<p>Jeżeli <span class="math inline">\(u\)</span> i <span class="math inline">\(v\)</span> mają ciągłe pochodne na przedziale, to</p>
+<p>Niech <span class="math inline">\(u\)</span>, <span class="math inline">\(v\)</span> będą funkcjami różniczkowalnymi na przedziale <span class="math inline">\(I\)</span>. Jeżeli <span class="math inline">\(u\)</span> i <span class="math inline">\(v\)</span> mają ciągłe pochodne, to</p>
 <p><span class="math display">\[
 \int u(x)v'(x)\,dx=u(x)v(x)-\int u'(x)v(x)\,dx.
 \]</span></p>
-<p>W skrócie <span class="math inline">\(\int u\,dv=uv-\int v\,du\)</span>. Po wyznaczeniu całki po prawej stronie dopisujemy jedną stałą <span class="math inline">\(C\)</span>.</p>
+<p>W skrócie <span class="math inline">\(\int u\,dv=uv-\int v\,du\)</span>.</p>
 </div>
-<section id="przykład-z-iloczynem" class="level2">
-<h2 class="anchored" data-anchor-id="przykład-z-iloczynem">Przykład z iloczynem</h2>
+<p><strong>Przykład</strong> Obliczyć całkę nieoznaczoną <span class="math inline">\(\int xe^x\,dx\)</span>.</p>
 <p>W całce <span class="math inline">\(\int xe^x\,dx\)</span> wybieramy <span class="math inline">\(u=x\)</span> i <span class="math inline">\(dv=e^x\,dx\)</span>. Wtedy <span class="math inline">\(du=dx\)</span> oraz <span class="math inline">\(v=e^x\)</span>, a nowa całka zawiera już tylko funkcję wykładniczą.</p>
 <p><span class="math display">\[
 \int xe^x\,dx=xe^x-\int e^x\,dx=(x-1)e^x+C.
 \]</span></p>
-</section>
-<section id="przykład-z-logarytmem" class="level2">
-<h2 class="anchored" data-anchor-id="przykład-z-logarytmem">Przykład z logarytmem</h2>
-<p>Na <span class="math inline">\((0,\infty)\)</span> zapisujemy <span class="math inline">\(\ln x\)</span> jako iloczyn <span class="math inline">\(\ln x\cdot 1\)</span>. Wybieramy <span class="math inline">\(u=\ln x\)</span> i <span class="math inline">\(dv=dx\)</span>, więc <span class="math inline">\(du=dx/x\)</span> i <span class="math inline">\(v=x\)</span>.</p>
+<p><strong>Przykład</strong> Obliczyć całkę nieoznaczoną <span class="math inline">\(\int \ln x\,dx\)</span>.</p>
+<p>Wyrażenie pod całką <span class="math inline">\(\ln x\)</span> możemy zapisać jako iloczyn <span class="math inline">\(\ln x\cdot 1\)</span>. Wybieramy <span class="math inline">\(u=\ln x\)</span> i <span class="math inline">\(dv=dx\)</span>, więc <span class="math inline">\(du=dx/x\)</span> i <span class="math inline">\(v=x\)</span>. Po zastosowaniu wzoru na całkowanie przez części otrzymujemy</p>
 <p><span class="math display">\[
 \int \ln x\,dx=x\ln x-\int 1\,dx=x\ln x-x+C.
 \]</span></p>
-</section>
 <section id="ćwiczenia-interaktywne" class="level2">
 <h2 class="anchored" data-anchor-id="ćwiczenia-interaktywne">Ćwiczenia interaktywne</h2>
-<p>W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk <strong>Sprawdź</strong> daje podpowiedź lub wyjaśnienie.</p>
 <div data-choice-quiz="">
   <fieldset class="border rounded p-3 mb-3" data-hint="Funkcja v ma mieć pochodną e do potęgi 2x." data-explanation="Różniczkowanie ½ e do potęgi 2x daje e do potęgi 2x.">
     <legend class="float-none w-auto px-2 fs-6 fw-semibold">Dla \(\int x e^{2x}\,dx\) wybieramy \(u=x\), \(dv=e^{2x}\,dx\). Którą funkcję \(v\) można przyjąć?</legend>
@@ -306,7 +299,7 @@ window.Quarto = {
   </fieldset>
 
   <fieldset class="border rounded p-3 mb-3" data-hint="Oblicz pochodną ln x i znajdź jedną funkcję pierwotną x." data-explanation="Z u = ln x wynika du = dx/x. Wybieramy v = x²/2, zatem v du = (x/2) dx.">
-    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Całkujemy \(\int x\ln x\,dx\) na \((0,\infty)\), przyjmując \(u=\ln x\) i \(dv=x\,dx\). Zaznacz wszystkie poprawne stwierdzenia.</legend>
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Całkujemy \(\int x\ln x\,dx\) przyjmując \(u=\ln x\) i \(dv=x\,dx\). Zaznacz wszystkie poprawne stwierdzenia.</legend>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-czesci-kilka" data-correct=""> \(du=\frac{dx}{x}\)</label>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-czesci-kilka" data-correct=""> Można przyjąć \(v=\frac{x^2}{2}\).</label>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-czesci-kilka"> Można przyjąć \(v=\ln x\).</label>
@@ -344,7 +337,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="zadania-do-wykonania">Zadania do wykonania</h2>
 <ol type="1">
 <li>Oblicz <span class="math inline">\(\int x\sin x\,dx\)</span>, wybierając <span class="math inline">\(u=x\)</span> i <span class="math inline">\(dv=\sin x\,dx\)</span>.</li>
-<li>Oblicz <span class="math inline">\(\int x\ln x\,dx\)</span> na <span class="math inline">\((0,\infty)\)</span>. Wybierz czynnik, który po zróżniczkowaniu uprości nową całkę.</li>
+<li>Oblicz <span class="math inline">\(\int x\ln x\,dx\)</span>.</li>
 <li>Oblicz <span class="math inline">\(\int x^2e^x\,dx\)</span>, stosując całkowanie przez części dwukrotnie. Sprawdź wynik przez różniczkowanie.</li>
 </ol>
 

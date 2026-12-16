@@ -240,9 +240,7 @@ window.Quarto = {
     <h2 id="toc-title">Spis treści</h2>
    
   <ul>
-  <li><a href="#rozkład-na-ułamki-proste" id="toc-rozkład-na-ułamki-proste" class="nav-link active" data-scroll-target="#rozkład-na-ułamki-proste">Rozkład na ułamki proste</a></li>
-  <li><a href="#przykład-z-mianownikiem-kwadratowym" id="toc-przykład-z-mianownikiem-kwadratowym" class="nav-link" data-scroll-target="#przykład-z-mianownikiem-kwadratowym">Przykład z mianownikiem kwadratowym</a></li>
-  <li><a href="#ćwiczenia-interaktywne" id="toc-ćwiczenia-interaktywne" class="nav-link" data-scroll-target="#ćwiczenia-interaktywne">Ćwiczenia interaktywne</a></li>
+  <li><a href="#ćwiczenia-interaktywne" id="toc-ćwiczenia-interaktywne" class="nav-link active" data-scroll-target="#ćwiczenia-interaktywne">Ćwiczenia interaktywne</a></li>
   <li><a href="#zadania-do-wykonania" id="toc-zadania-do-wykonania" class="nav-link" data-scroll-target="#zadania-do-wykonania">Zadania do wykonania</a></li>
   </ul>
 </nav>
@@ -271,36 +269,50 @@ window.Quarto = {
 
 <div class="integral-definition">
 <p><strong>Definicja. Funkcja wymierna</strong></p>
-<p>Funkcja wymierna ma postać <span class="math inline">\(P(x)/Q(x)\)</span>, gdzie <span class="math inline">\(P\)</span> i <span class="math inline">\(Q\)</span> są wielomianami, a <span class="math inline">\(Q\)</span> nie jest wielomianem zerowym. Wyrażenie ma sens dla tych <span class="math inline">\(x\)</span>, dla których <span class="math inline">\(Q(x)\ne0\)</span>.</p>
-<p><strong>Przykład.</strong> Funkcja <span class="math inline">\(1/(x^2-1)\)</span> jest określona dla <span class="math inline">\(x\ne -1,1\)</span>.</p>
+<p><em>Funkcją wymierną</em> nazywamy funkcję postaci <span class="math inline">\(P(x)/Q(x)\)</span>, gdzie <span class="math inline">\(P\)</span> i <span class="math inline">\(Q\)</span> są wielomianami, <span class="math inline">\(Q\)</span> nie jest wielomianem zerowym. Wyrażenie ma sens dla tych <span class="math inline">\(x\)</span>, dla których <span class="math inline">\(Q(x)\ne0\)</span>.</p>
+<p><strong>Przykład.</strong> Funkcja <span class="math inline">\(f(x)=1/(x^2-1)\)</span> jest funkcją wymierną określoną dla <span class="math inline">\(x\in \mathbb{R} \setminus \{-1,1\}\)</span>.</p>
 </div>
-<section id="rozkład-na-ułamki-proste" class="level2">
-<h2 class="anchored" data-anchor-id="rozkład-na-ułamki-proste">Rozkład na ułamki proste</h2>
-<p>Jeżeli stopień licznika jest co najmniej równy stopniowi mianownika, zacznij od dzielenia wielomianów. Pozostały ułamek ma licznik niższego stopnia od mianownika.</p>
 <div class="integral-theorem">
 <p><strong>Twierdzenie. Rozkład na ułamki proste</strong></p>
-<p>Ułamek wymierny o liczniku stopnia niższego niż mianownik można rozłożyć na sumę ułamków prostych. Dla czynnika <span class="math inline">\((x-a)^m\)</span> w mianowniku występują składniki <span class="math inline">\(A_k/(x-a)^k\)</span>, gdzie <span class="math inline">\(k=1,\ldots,m\)</span>. Dla nierozkładalnego nad <span class="math inline">\(\mathbb R\)</span> czynnika kwadratowego <span class="math inline">\(q(x)^m\)</span> występują składniki <span class="math inline">\((B_kx+D_k)/q(x)^k\)</span> dla tych samych potęg.</p>
+<p>Niech <span class="math inline">\(P,Q\)</span> będą wielomianami, <span class="math inline">\(Q\not\equiv 0\)</span> oraz stopień wielomianu <span class="math inline">\(P\)</span> jest mniejszy niż stopień wielomianu <span class="math inline">\(Q\)</span>. Wówczas funkcję wymierną</p>
+<p><span class="math display">\[
+R(x)=\frac{P(x)}{Q(x)}
+\]</span></p>
+<p>można jednoznacznie rozłożyć na sumę ułamków prostych według następujących zasad:</p>
+<ol type="1">
+<li><p>Każdemu czynnikowi liniowemu <span class="math inline">\((x-a)^m\)</span> występującemu w rozkładzie mianownika na czynniki nierozkładalne odpowiada suma</p>
+<p><span class="math display">\[
+\frac{A_1}{x-a}
++\frac{A_2}{(x-a)^2}
++\ldots
++\frac{A_m}{(x-a)^m}.
+\]</span></p></li>
+<li><p>Każdemu czynnikowi kwadratowemu <span class="math inline">\(q(x)^m\)</span>, gdzie <span class="math inline">\(q(x)=x^2+bx+c\)</span> jest wielomianem nierozkładalnym, odpowiada suma</p>
+<p><span class="math display">\[
+\frac{B_1x+D_1}{q(x)}
++\frac{B_2x+D_2}{q(x)^2}
++\ldots
++\frac{B_mx+D_m}{q(x)^m}.
+\]</span></p></li>
+</ol>
+<p>Wszystkie współczynniki <span class="math inline">\(A_k,B_k,D_k\)</span> są liczbami rzeczywistymi i są jednoznacznie wyznaczone.</p>
 </div>
 <p><strong>Przykład.</strong> Rozkładamy <span class="math inline">\(x^2-1=(x-1)(x+1)\)</span> i szukamy współczynników <span class="math inline">\(A,B\)</span> spełniających</p>
 <p><span class="math display">\[
 \frac{1}{x^2-1}=\frac{A}{x-1}+\frac{B}{x+1}.
 \]</span></p>
-<p>Po pomnożeniu przez mianownik otrzymujemy tożsamość wielomianową <span class="math inline">\(1=A(x+1)+B(x-1)\)</span>. Dla <span class="math inline">\(x=1\)</span> wynika z niej <span class="math inline">\(A=1/2\)</span>, a dla <span class="math inline">\(x=-1\)</span> otrzymujemy <span class="math inline">\(B=-1/2\)</span>. Zatem</p>
+<p>Po pomnożeniu przez wspólny mianownik otrzymujemy tożsamość wielomianową <span class="math inline">\(1=A(x+1)+B(x-1)\)</span>. Dla <span class="math inline">\(x=1\)</span> wynika z niej <span class="math inline">\(A=1/2\)</span>, a dla <span class="math inline">\(x=-1\)</span> otrzymujemy <span class="math inline">\(B=-1/2\)</span>. Zatem</p>
 <p><span class="math display">\[
 \int\frac{dx}{x^2-1}=\frac12\ln|x-1|-\frac12\ln|x+1|+C.
 \]</span></p>
-<p>Stałą wybieramy osobno na każdym z trzech przedziałów dziedziny.</p>
-</section>
-<section id="przykład-z-mianownikiem-kwadratowym" class="level2">
-<h2 class="anchored" data-anchor-id="przykład-z-mianownikiem-kwadratowym">Przykład z mianownikiem kwadratowym</h2>
-<p>Jeśli licznik jest wielokrotnością pochodnej mianownika, użyj podstawienia. Przy stałym liczniku i mianowniku postaci <span class="math inline">\(1+x^2\)</span> skorzystaj z pochodnej funkcji <span class="math inline">\(\arctan\)</span>. Na przykład</p>
+<p>Na koniec zwróćmy uwagę, że stałą mozna wybrać osobno na każdym z trzech przedziałów dziedziny.</p>
+<p><strong>Przykład</strong></p>
+<p>Jeżeli w wyrażeniu wymiernym licznik jest wielokrotnością pochodnej mianownika, to całkę można obliczyć przez podstawienie.</p>
 <p><span class="math display">\[
-\int\frac{x+2}{1+x^2}\,dx=\frac12\ln(1+x^2)+2\arctan x+C.
+\int\frac{x+2}{1+x^2}\,dx= \int\frac{x}{1+x^2}\,dx + 2\int\frac{1}{1+x^2}\,dx = \frac12\ln(1+x^2)+2\arctan x+C.
 \]</span></p>
-</section>
 <section id="ćwiczenia-interaktywne" class="level2">
 <h2 class="anchored" data-anchor-id="ćwiczenia-interaktywne">Ćwiczenia interaktywne</h2>
-<p>W pierwszym pytaniu wybierz jedną odpowiedź. W drugim zaznacz wszystkie poprawne. Przycisk <strong>Sprawdź</strong> daje podpowiedź lub wyjaśnienie.</p>
 <div data-choice-quiz="">
   <fieldset class="border rounded p-3 mb-3" data-hint="Sprowadź wybraną sumę do wspólnego mianownika x(x + 2)." data-explanation="Dwie połówki dają w liczniku (x + 2)/2 + x/2 = x + 1.">
     <legend class="float-none w-auto px-2 fs-6 fw-semibold">Wybierz poprawny rozkład \(\frac{x+1}{x(x+2)}\) na ułamki proste.</legend>
@@ -312,7 +324,7 @@ window.Quarto = {
   </fieldset>
 
   <fieldset class="border rounded p-3 mb-3" data-hint="Uwzględnij obie potęgi czynnika liniowego i licznik stopnia niższego od czynnika kwadratowego." data-explanation="Czynnik liniowy daje mianowniki x − 1 i (x − 1)². Nad x² + 1 zapisujemy licznik liniowy.">
-    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Które składniki przewiduje ogólna postać rozkładu ułamka właściwego z mianownikiem \((x-1)^2(x^2+1)\)? Zaznacz wszystkie pasujące.</legend>
+    <legend class="float-none w-auto px-2 fs-6 fw-semibold">Które z poniższych wyrażeń mogą wystąpić w mianownikach ułamków prostych rozkładu wyrażenia z mianownikiem \((x-1)^2(x^2+1)\)? Zaznacz wszystkie pasujące.</legend>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka" data-correct=""> \(\frac{A}{x-1}\)</label>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka"> \(\frac{Bx+C}{(x^2+1)^2}\)</label>
     <label class="d-block mb-2"><input type="checkbox" name="powtorka-wymierne-kilka" data-correct=""> \(\frac{D}{(x-1)^2}\)</label>
@@ -349,9 +361,9 @@ window.Quarto = {
 <section id="zadania-do-wykonania" class="level2">
 <h2 class="anchored" data-anchor-id="zadania-do-wykonania">Zadania do wykonania</h2>
 <ol type="1">
-<li>Rozłóż <span class="math inline">\(\frac{1}{(x-1)(x+3)}\)</span> na ułamki proste i oblicz całkę nieoznaczoną. Podaj przedziały, na których obowiązuje wzór.</li>
+<li>Rozłóż <span class="math inline">\(\frac{1}{(x-1)(x+3)}\)</span> na ułamki proste i oblicz całkę nieoznaczoną.</li>
 <li>Podziel licznik przez mianownik w wyrażeniu <span class="math inline">\(\frac{x^2+1}{x-2}\)</span>, a następnie oblicz jego całkę nieoznaczoną.</li>
-<li>Rozłóż <span class="math inline">\(\frac{1}{x(x+1)^2}\)</span> na ułamki proste, uwzględniając składniki z mianownikami <span class="math inline">\(x+1\)</span> i <span class="math inline">\((x+1)^2\)</span>. Oblicz całkę nieoznaczoną.</li>
+<li>Rozłóż <span class="math inline">\(\frac{1}{x(x+1)^2}\)</span> na sumę ułamków prostych. Oblicz całkę nieoznaczoną.</li>
 </ol>
 
 
