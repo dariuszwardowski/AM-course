@@ -273,19 +273,35 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="od-pochodnej-do-funkcji-pierwotnej">Od pochodnej do funkcji pierwotnej</h2>
 <div class="integral-definition">
 <p><strong>Definicja. Funkcja pierwotna</strong></p>
-<p>Funkcja <span class="math inline">\(F\)</span> jest funkcją pierwotną funkcji <span class="math inline">\(f\)</span> na przedziale otwartym <span class="math inline">\(I\)</span>, gdy <span class="math inline">\(F'(x)=f(x)\)</span> dla każdego <span class="math inline">\(x\in I\)</span>.</p>
-<p><strong>Przykład.</strong> Funkcja <span class="math inline">\(F(x)=x^3\)</span> jest funkcją pierwotną <span class="math inline">\(f(x)=3x^2\)</span> na <span class="math inline">\(\mathbb R\)</span>, ponieważ <span class="math inline">\((x^3)'=3x^2\)</span>.</p>
+<p>Funkcję <span class="math inline">\(F\colon I\to\mathbb{R}\)</span> nazywamy <em>funkcją pierwotną</em> funkcji <span class="math inline">\(f\)</span> zdefiniowanej na przedziale otwartym <span class="math inline">\(I\)</span>, jeżeli <span class="math display">\[F'(x)=f(x)\]</span> dla każdego <span class="math inline">\(x\in I\)</span>.</p>
 </div>
+<p><strong>Przykład.</strong></p>
+<ol type="1">
+<li>Funkcja <span class="math inline">\(F(x)=x^4-2\)</span> jest funkcją pierwotną <span class="math inline">\(f(x)=4x^3\)</span> na <span class="math inline">\(\mathbb R\)</span>, ponieważ <span class="math inline">\((x^4-2)'=4x^3\)</span>.</li>
+<li>Funkcja <span class="math inline">\(F(x)=x^3\)</span> jest funkcją pierwotną <span class="math inline">\(f(x)=3x^2\)</span> na <span class="math inline">\(\mathbb R\)</span>, ponieważ <span class="math inline">\((x^3)'=3x^2\)</span>.</li>
+<li>Funkcja <span class="math inline">\(F(x)=-\cos x\)</span> jest funkcją pierwotną <span class="math inline">\(f(x)=\sin x\)</span> na <span class="math inline">\(\mathbb R\)</span>, ponieważ <span class="math inline">\((-\cos x)'=\sin x\)</span>.</li>
+<li>Funkcja <span class="math inline">\(F(x)=x^3+2x+1\)</span> jest funkcją pierwotną <span class="math inline">\(f(x)=3x^2+2\)</span> na <span class="math inline">\(\mathbb R\)</span>, ponieważ <span class="math inline">\((x^3+2x+1)'=3x^2+2\)</span>.</li>
+</ol>
 <div class="integral-theorem">
 <p><strong>Twierdzenie. Istnienie i postać funkcji pierwotnych</strong></p>
-<p>Każda funkcja ciągła na przedziale otwartym ma na nim funkcję pierwotną. Jeżeli <span class="math inline">\(F\)</span> jest jedną funkcją pierwotną <span class="math inline">\(f\)</span> na tym przedziale, to każda inna ma postać <span class="math inline">\(F+C\)</span> dla pewnego <span class="math inline">\(C\in\mathbb R\)</span>.</p>
+<p>Każda funkcja ciągła <span class="math inline">\(f\colon I\to\mathbb{R}\)</span> zdefiniowanana na przedziale otwartym <span class="math inline">\(I\)</span> posiada funkcję pierwotną. Jeżeli <span class="math inline">\(F\)</span> jest funkcją pierwotną funkcji <span class="math inline">\(f\)</span> na <span class="math inline">\(I\)</span>, to każda inna funkcja pierwotna ma postać <span class="math inline">\(F+C\)</span> dla pewnego <span class="math inline">\(C\in\mathbb R\)</span>.</p>
 </div>
+<p><strong>Przykład.</strong> Każda z poniższych funkcji jest funkcją pierwotną funkcji <span class="math inline">\(f(x)=4x^3\)</span> na <span class="math inline">\(\mathbb R\)</span>:</p>
+<ol type="1">
+<li><span class="math inline">\(F_1(x)=x^4-2\)</span>,</li>
+<li><span class="math inline">\(F_2(x)=x^4+5\)</span>,</li>
+<li><span class="math inline">\(F_3(x)=x^4\)</span>.</li>
+</ol>
 <div class="integral-definition">
 <p><strong>Definicja. Całka nieoznaczona</strong></p>
-<p>Całka nieoznaczona <span class="math inline">\(\int f(x)\,dx\)</span> na przedziale <span class="math inline">\(I\)</span> to rodzina wszystkich funkcji pierwotnych <span class="math inline">\(f\)</span> na <span class="math inline">\(I\)</span>. Jeśli znamy jedną z nich, zapisujemy tę rodzinę jako <span class="math inline">\(F(x)+C\)</span>, gdzie <span class="math inline">\(C\in\mathbb R\)</span>.</p>
-<p><strong>Przykład.</strong> <span class="math inline">\(\int 3x^2\,dx=x^3+C\)</span>. Zarówno <span class="math inline">\(x^3\)</span>, jak i <span class="math inline">\(x^3-4\)</span> należą do tej rodziny.</p>
+<p><em>Całkę nieoznaczoną</em> funkcji <span class="math inline">\(f\)</span> określonej na przedziale <span class="math inline">\(I\)</span> oznaczamy symbolem <span class="math inline">\(\int f(x)\,dx\)</span> i nazywamy rodzinę wszystkich funkcji pierwotnych <span class="math inline">\(f\)</span> na <span class="math inline">\(I\)</span>.</p>
 </div>
-<p>Stała <span class="math inline">\(C\)</span> jest dowolna na każdym przedziale, na którym całkujemy. Na przykład <span class="math inline">\(\ln|x|\)</span> ma pochodną <span class="math inline">\(1/x\)</span> dla <span class="math inline">\(x\ne0\)</span>, a na przedziałach <span class="math inline">\((-\infty,0)\)</span> i <span class="math inline">\((0,\infty)\)</span> można wybrać stałe niezależnie.</p>
+<p><strong>Przykład.</strong></p>
+<ol type="1">
+<li><span class="math inline">\(\int 3x^2\,dx=x^3+C\)</span>;</li>
+<li><span class="math inline">\(\int \sin x\,dx=-\cos x+C\)</span>;</li>
+<li><span class="math inline">\(\int e^x\,dx=e^x+C\)</span>.</li>
+</ol>
 </section>
 <section id="podstawowe-wzory" class="level2">
 <h2 class="anchored" data-anchor-id="podstawowe-wzory">Podstawowe wzory</h2>
@@ -337,17 +353,15 @@ window.Quarto = {
 </table>
 <div class="integral-theorem">
 <p><strong>Twierdzenie. Liniowość całkowania</strong></p>
-<p>Jeśli <span class="math inline">\(F'=f\)</span> i <span class="math inline">\(G'=g\)</span> na tym samym przedziale, to <span class="math inline">\(\int (\alpha f(x)+\beta g(x))\,dx=\alpha F(x)+\beta G(x)+C\)</span> dla dowolnych stałych <span class="math inline">\(\alpha,\beta\in\mathbb R\)</span>.</p>
+<p>Jeśli <span class="math inline">\(F\)</span> i <span class="math inline">\(G\)</span> są funkcjami pierwotnymi odpowiednio funkcji <span class="math inline">\(f\)</span> i <span class="math inline">\(g\)</span> zdefiniowanymi na tym samym przedziale, to <span class="math inline">\(\int (\alpha f(x)+\beta g(x))\,dx=\alpha F(x)+\beta G(x)+C\)</span> dla dowolnych stałych <span class="math inline">\(\alpha,\beta\in\mathbb R\)</span>.</p>
 </div>
-<p><strong>Przykład.</strong> Całkujemy każdy składnik osobno.</p>
+<p><strong>Przykład.</strong></p>
 <p><span class="math display">\[
 \int (6x^2-2+\cos x)\,dx=2x^3-2x+\sin x+C.
 \]</span></p>
-<p>Aby sprawdzić wynik, oblicz pochodną prawej strony. Powinna być równa funkcji podcałkowej.</p>
 </section>
 <section id="ćwiczenia-interaktywne" class="level2">
 <h2 class="anchored" data-anchor-id="ćwiczenia-interaktywne">Ćwiczenia interaktywne</h2>
-<p>Spróbuj odpowiedzieć w pamięci. W pytaniach 7 i 9 zaznacz wszystkie poprawne odpowiedzi. W pozostałych wybierz po jednej. Każdą odpowiedź możesz sprawdzić przyciskiem <strong>Sprawdź</strong>.</p>
 <div id="quiz-calka-nieoznaczona" data-choice-quiz="">
   <fieldset class="border rounded p-3 mb-3" data-hint="Oblicz pochodną wybranej funkcji. Powinna wyjść funkcja 4x³." data-explanation="Pochodna x⁴ wynosi 4x³, a pochodna stałej −2 jest zerem.">
     <legend class="float-none w-auto px-2 fs-6 fw-semibold">1. Która funkcja jest funkcją pierwotną \(f(x)=4x^3\) na \(\mathbb R\)?</legend>
